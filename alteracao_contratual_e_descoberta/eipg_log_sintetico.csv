@@ -1,0 +1,2437 @@
+case:concept:name,concept:name,time:timestamp
+C000,Registrar justificativa,2022-12-19 00:00:00+00:00
+C000,Encaminhar à instrução,2022-12-19 00:00:00+00:00
+C000,Emitir parecer jurídico,2023-01-08 00:00:00+00:00
+C000,Emitir parecer técnico,2023-01-23 00:00:00+00:00
+C000,Aprovar aditivo,2023-01-25 00:00:00+00:00
+C000,Assinar TA na vigência,2023-02-01 00:00:00+00:00
+C000,Publicar extrato,2023-02-09 00:00:00+00:00
+C001,Registrar justificativa,2022-12-09 00:00:00+00:00
+C001,Encaminhar à instrução,2022-12-10 00:00:00+00:00
+C001,Emitir parecer jurídico,2022-12-21 00:00:00+00:00
+C001,Emitir parecer técnico,2022-12-24 00:00:00+00:00
+C001,Aprovar aditivo,2022-12-28 00:00:00+00:00
+C001,Assinar TA fora da vigência,2023-01-02 00:00:00+00:00
+C001,Publicar extrato,2023-01-04 00:00:00+00:00
+C002,Registrar justificativa,2022-12-16 00:00:00+00:00
+C002,Encaminhar à instrução,2022-12-17 00:00:00+00:00
+C002,Emitir parecer técnico,2022-12-26 00:00:00+00:00
+C002,Emitir parecer jurídico,2022-12-31 00:00:00+00:00
+C002,Aprovar aditivo,2023-01-04 00:00:00+00:00
+C002,Assinar TA fora da vigência,2023-01-05 00:00:00+00:00
+C002,Publicar extrato,2023-01-14 00:00:00+00:00
+C003,Registrar justificativa,2022-12-11 00:00:00+00:00
+C003,Encaminhar à instrução,2022-12-11 00:00:00+00:00
+C003,Emitir parecer técnico,2022-12-18 00:00:00+00:00
+C003,Emitir parecer jurídico,2022-12-30 00:00:00+00:00
+C003,Devolver para ajuste,2023-01-02 00:00:00+00:00
+C003,Encaminhar à instrução,2023-01-02 00:00:00+00:00
+C003,Emitir parecer jurídico,2023-01-15 00:00:00+00:00
+C003,Emitir parecer técnico,2023-01-30 00:00:00+00:00
+C003,Aprovar aditivo,2023-02-02 00:00:00+00:00
+C003,Assinar TA fora da vigência,2023-02-05 00:00:00+00:00
+C003,Publicar extrato,2023-02-10 00:00:00+00:00
+C004,Registrar justificativa,2023-05-17 00:00:00+00:00
+C004,Encaminhar à instrução,2023-05-18 00:00:00+00:00
+C004,Emitir parecer jurídico,2023-05-24 00:00:00+00:00
+C004,Emitir parecer técnico,2023-05-27 00:00:00+00:00
+C004,Aprovar aditivo,2023-05-31 00:00:00+00:00
+C004,Assinar TA fora da vigência,2023-06-01 00:00:00+00:00
+C004,Publicar extrato,2023-06-11 00:00:00+00:00
+C005,Registrar justificativa,2021-11-13 00:00:00+00:00
+C005,Encaminhar à instrução,2021-11-13 00:00:00+00:00
+C005,Emitir parecer jurídico,2021-11-20 00:00:00+00:00
+C005,Emitir parecer técnico,2021-12-05 00:00:00+00:00
+C005,Devolver para ajuste,2021-12-08 00:00:00+00:00
+C005,Encaminhar à instrução,2021-12-08 00:00:00+00:00
+C005,Emitir parecer jurídico,2021-12-27 00:00:00+00:00
+C005,Emitir parecer técnico,2022-01-02 00:00:00+00:00
+C005,Aprovar aditivo,2022-01-07 00:00:00+00:00
+C005,Assinar TA fora da vigência,2022-01-10 00:00:00+00:00
+C005,Publicar extrato,2022-01-13 00:00:00+00:00
+C006,Registrar justificativa,2022-07-11 00:00:00+00:00
+C006,Encaminhar à instrução,2022-07-12 00:00:00+00:00
+C006,Emitir parecer técnico,2022-07-25 00:00:00+00:00
+C006,Emitir parecer jurídico,2022-08-09 00:00:00+00:00
+C006,Devolver para ajuste,2022-08-13 00:00:00+00:00
+C006,Encaminhar à instrução,2022-08-13 00:00:00+00:00
+C006,Emitir parecer técnico,2022-08-17 00:00:00+00:00
+C006,Emitir parecer jurídico,2022-08-30 00:00:00+00:00
+C006,Aprovar aditivo,2022-08-31 00:00:00+00:00
+C006,Assinar TA fora da vigência,2022-09-08 00:00:00+00:00
+C006,Publicar extrato,2022-09-18 00:00:00+00:00
+C007,Registrar justificativa,2023-05-14 00:00:00+00:00
+C007,Encaminhar à instrução,2023-05-14 00:00:00+00:00
+C007,Emitir parecer técnico,2023-05-20 00:00:00+00:00
+C007,Emitir parecer jurídico,2023-06-07 00:00:00+00:00
+C007,Aprovar aditivo,2023-06-09 00:00:00+00:00
+C007,Assinar TA fora da vigência,2023-06-17 00:00:00+00:00
+C007,Publicar extrato,2023-06-23 00:00:00+00:00
+C008,Registrar justificativa,2022-08-17 00:00:00+00:00
+C008,Encaminhar à instrução,2022-08-17 00:00:00+00:00
+C008,Emitir parecer jurídico,2022-09-05 00:00:00+00:00
+C008,Emitir parecer técnico,2022-09-12 00:00:00+00:00
+C008,Devolver para ajuste,2022-09-16 00:00:00+00:00
+C008,Encaminhar à instrução,2022-09-17 00:00:00+00:00
+C008,Emitir parecer técnico,2022-09-22 00:00:00+00:00
+C008,Emitir parecer jurídico,2022-10-05 00:00:00+00:00
+C008,Aprovar aditivo,2022-10-10 00:00:00+00:00
+C008,Assinar TA fora da vigência,2022-10-14 00:00:00+00:00
+C008,Publicar extrato,2022-10-22 00:00:00+00:00
+C009,Registrar justificativa,2021-10-30 00:00:00+00:00
+C009,Encaminhar à instrução,2021-10-30 00:00:00+00:00
+C009,Emitir parecer técnico,2021-11-12 00:00:00+00:00
+C009,Emitir parecer jurídico,2021-11-18 00:00:00+00:00
+C009,Assinar TA fora da vigência,2021-11-26 00:00:00+00:00
+C009,Publicar extrato,2021-11-29 00:00:00+00:00
+C010,Registrar justificativa,2023-05-18 00:00:00+00:00
+C010,Encaminhar à instrução,2023-05-18 00:00:00+00:00
+C010,Emitir parecer jurídico,2023-05-21 00:00:00+00:00
+C010,Emitir parecer técnico,2023-06-04 00:00:00+00:00
+C010,Aprovar aditivo,2023-06-09 00:00:00+00:00
+C010,Assinar TA na vigência,2023-06-17 00:00:00+00:00
+C010,Publicar extrato,2023-06-20 00:00:00+00:00
+C011,Registrar justificativa,2022-10-24 00:00:00+00:00
+C011,Encaminhar à instrução,2022-10-24 00:00:00+00:00
+C011,Emitir parecer jurídico,2022-10-30 00:00:00+00:00
+C011,Emitir parecer técnico,2022-11-13 00:00:00+00:00
+C011,Devolver para ajuste,2022-11-15 00:00:00+00:00
+C011,Encaminhar à instrução,2022-11-15 00:00:00+00:00
+C011,Emitir parecer jurídico,2022-11-27 00:00:00+00:00
+C011,Emitir parecer técnico,2022-12-11 00:00:00+00:00
+C011,Aprovar aditivo,2022-12-15 00:00:00+00:00
+C011,Assinar TA fora da vigência,2022-12-17 00:00:00+00:00
+C011,Publicar extrato,2022-12-20 00:00:00+00:00
+C012,Registrar justificativa,2022-05-16 00:00:00+00:00
+C012,Encaminhar à instrução,2022-05-16 00:00:00+00:00
+C012,Emitir parecer técnico,2022-05-24 00:00:00+00:00
+C012,Emitir parecer jurídico,2022-06-08 00:00:00+00:00
+C012,Aprovar aditivo,2022-06-13 00:00:00+00:00
+C012,Assinar TA fora da vigência,2022-06-15 00:00:00+00:00
+C012,Publicar extrato,2022-06-22 00:00:00+00:00
+C013,Registrar justificativa,2022-08-07 00:00:00+00:00
+C013,Encaminhar à instrução,2022-08-07 00:00:00+00:00
+C013,Emitir parecer jurídico,2022-08-12 00:00:00+00:00
+C013,Emitir parecer técnico,2022-08-24 00:00:00+00:00
+C013,Devolver para ajuste,2022-08-25 00:00:00+00:00
+C013,Encaminhar à instrução,2022-08-25 00:00:00+00:00
+C013,Emitir parecer técnico,2022-08-29 00:00:00+00:00
+C013,Emitir parecer jurídico,2022-09-16 00:00:00+00:00
+C013,Aprovar aditivo,2022-09-21 00:00:00+00:00
+C013,Assinar TA na vigência,2022-09-22 00:00:00+00:00
+C013,Publicar extrato,2022-10-02 00:00:00+00:00
+C014,Registrar justificativa,2023-05-27 00:00:00+00:00
+C014,Encaminhar à instrução,2023-05-28 00:00:00+00:00
+C014,Emitir parecer técnico,2023-06-06 00:00:00+00:00
+C014,Emitir parecer jurídico,2023-06-13 00:00:00+00:00
+C014,Aprovar aditivo,2023-06-17 00:00:00+00:00
+C014,Assinar TA fora da vigência,2023-06-18 00:00:00+00:00
+C014,Publicar extrato,2023-06-22 00:00:00+00:00
+C015,Registrar justificativa,2023-05-03 00:00:00+00:00
+C015,Encaminhar à instrução,2023-05-04 00:00:00+00:00
+C015,Emitir parecer técnico,2023-05-12 00:00:00+00:00
+C015,Aprovar aditivo,2023-05-16 00:00:00+00:00
+C015,Assinar TA na vigência,2023-05-22 00:00:00+00:00
+C015,Publicar extrato,2023-05-28 00:00:00+00:00
+C016,Registrar justificativa,2022-09-18 00:00:00+00:00
+C016,Encaminhar à instrução,2022-09-18 00:00:00+00:00
+C016,Emitir parecer jurídico,2022-09-22 00:00:00+00:00
+C016,Emitir parecer técnico,2022-09-29 00:00:00+00:00
+C016,Aprovar aditivo,2022-10-03 00:00:00+00:00
+C016,Assinar TA na vigência,2022-10-07 00:00:00+00:00
+C016,Publicar extrato,2022-10-16 00:00:00+00:00
+C017,Registrar justificativa,2023-04-21 00:00:00+00:00
+C017,Encaminhar à instrução,2023-04-21 00:00:00+00:00
+C017,Emitir parecer técnico,2023-05-01 00:00:00+00:00
+C017,Emitir parecer jurídico,2023-05-10 00:00:00+00:00
+C017,Aprovar aditivo,2023-05-12 00:00:00+00:00
+C017,Assinar TA fora da vigência,2023-05-17 00:00:00+00:00
+C017,Publicar extrato,2023-05-22 00:00:00+00:00
+C018,Registrar justificativa,2022-04-19 00:00:00+00:00
+C018,Encaminhar à instrução,2022-04-20 00:00:00+00:00
+C018,Emitir parecer técnico,2022-04-23 00:00:00+00:00
+C018,Devolver para ajuste,2022-04-26 00:00:00+00:00
+C018,Encaminhar à instrução,2022-04-26 00:00:00+00:00
+C018,Emitir parecer jurídico,2022-05-03 00:00:00+00:00
+C018,Emitir parecer técnico,2022-05-12 00:00:00+00:00
+C018,Aprovar aditivo,2022-05-15 00:00:00+00:00
+C018,Assinar TA na vigência,2022-05-17 00:00:00+00:00
+C018,Publicar extrato,2022-05-25 00:00:00+00:00
+C019,Registrar justificativa,2022-12-16 00:00:00+00:00
+C019,Encaminhar à instrução,2022-12-16 00:00:00+00:00
+C019,Emitir parecer jurídico,2022-12-20 00:00:00+00:00
+C019,Emitir parecer técnico,2022-12-26 00:00:00+00:00
+C019,Aprovar aditivo,2022-12-28 00:00:00+00:00
+C019,Assinar TA fora da vigência,2023-01-02 00:00:00+00:00
+C019,Publicar extrato,2023-01-08 00:00:00+00:00
+C020,Registrar justificativa,2022-08-03 00:00:00+00:00
+C020,Encaminhar à instrução,2022-08-03 00:00:00+00:00
+C020,Emitir parecer técnico,2022-08-15 00:00:00+00:00
+C020,Emitir parecer jurídico,2022-08-23 00:00:00+00:00
+C020,Aprovar aditivo,2022-08-27 00:00:00+00:00
+C020,Assinar TA fora da vigência,2022-08-31 00:00:00+00:00
+C020,Publicar extrato,2022-09-06 00:00:00+00:00
+C021,Registrar justificativa,2023-05-09 00:00:00+00:00
+C021,Encaminhar à instrução,2023-05-09 00:00:00+00:00
+C021,Emitir parecer jurídico,2023-05-13 00:00:00+00:00
+C021,Emitir parecer técnico,2023-05-18 00:00:00+00:00
+C021,Aprovar aditivo,2023-05-20 00:00:00+00:00
+C021,Assinar TA na vigência,2023-05-21 00:00:00+00:00
+C021,Publicar extrato,2023-05-23 00:00:00+00:00
+C022,Registrar justificativa,2023-05-17 00:00:00+00:00
+C022,Encaminhar à instrução,2023-05-18 00:00:00+00:00
+C022,Emitir parecer técnico,2023-05-26 00:00:00+00:00
+C022,Emitir parecer jurídico,2023-06-07 00:00:00+00:00
+C022,Aprovar aditivo,2023-06-10 00:00:00+00:00
+C022,Assinar TA fora da vigência,2023-06-14 00:00:00+00:00
+C022,Publicar extrato,2023-06-24 00:00:00+00:00
+C023,Registrar justificativa,2022-06-03 00:00:00+00:00
+C023,Encaminhar à instrução,2022-06-04 00:00:00+00:00
+C023,Emitir parecer jurídico,2022-06-15 00:00:00+00:00
+C023,Emitir parecer técnico,2022-06-24 00:00:00+00:00
+C023,Aprovar aditivo,2022-06-25 00:00:00+00:00
+C023,Assinar TA na vigência,2022-06-29 00:00:00+00:00
+C023,Publicar extrato,2022-07-07 00:00:00+00:00
+C024,Registrar justificativa,2022-06-24 00:00:00+00:00
+C024,Encaminhar à instrução,2022-06-25 00:00:00+00:00
+C024,Emitir parecer jurídico,2022-06-28 00:00:00+00:00
+C024,Emitir parecer técnico,2022-07-12 00:00:00+00:00
+C024,Aprovar aditivo,2022-07-15 00:00:00+00:00
+C024,Assinar TA fora da vigência,2022-07-19 00:00:00+00:00
+C024,Publicar extrato,2022-07-21 00:00:00+00:00
+C025,Registrar justificativa,2022-11-07 00:00:00+00:00
+C025,Encaminhar à instrução,2022-11-08 00:00:00+00:00
+C025,Emitir parecer técnico,2022-11-14 00:00:00+00:00
+C025,Emitir parecer jurídico,2022-12-03 00:00:00+00:00
+C025,Devolver para ajuste,2022-12-06 00:00:00+00:00
+C025,Encaminhar à instrução,2022-12-07 00:00:00+00:00
+C025,Emitir parecer jurídico,2022-12-17 00:00:00+00:00
+C025,Emitir parecer técnico,2022-12-26 00:00:00+00:00
+C025,Aprovar aditivo,2022-12-30 00:00:00+00:00
+C025,Assinar TA fora da vigência,2023-01-05 00:00:00+00:00
+C025,Publicar extrato,2023-01-12 00:00:00+00:00
+C026,Registrar justificativa,2023-05-19 00:00:00+00:00
+C026,Encaminhar à instrução,2023-05-19 00:00:00+00:00
+C026,Emitir parecer jurídico,2023-06-07 00:00:00+00:00
+C026,Emitir parecer técnico,2023-06-15 00:00:00+00:00
+C026,Aprovar aditivo,2023-06-19 00:00:00+00:00
+C026,Assinar TA fora da vigência,2023-06-23 00:00:00+00:00
+C026,Publicar extrato,2023-06-25 00:00:00+00:00
+C027,Registrar justificativa,2021-12-15 00:00:00+00:00
+C027,Encaminhar à instrução,2021-12-15 00:00:00+00:00
+C027,Emitir parecer jurídico,2022-01-04 00:00:00+00:00
+C027,Emitir parecer técnico,2022-01-16 00:00:00+00:00
+C027,Devolver para ajuste,2022-01-17 00:00:00+00:00
+C027,Encaminhar à instrução,2022-01-18 00:00:00+00:00
+C027,Emitir parecer jurídico,2022-01-29 00:00:00+00:00
+C027,Emitir parecer técnico,2022-02-01 00:00:00+00:00
+C027,Aprovar aditivo,2022-02-04 00:00:00+00:00
+C027,Assinar TA fora da vigência,2022-02-06 00:00:00+00:00
+C027,Publicar extrato,2022-02-14 00:00:00+00:00
+C028,Registrar justificativa,2022-09-12 00:00:00+00:00
+C028,Encaminhar à instrução,2022-09-13 00:00:00+00:00
+C028,Emitir parecer jurídico,2022-09-20 00:00:00+00:00
+C028,Emitir parecer técnico,2022-10-01 00:00:00+00:00
+C028,Aprovar aditivo,2022-10-05 00:00:00+00:00
+C028,Publicar extrato,2022-10-07 00:00:00+00:00
+C028,Assinar TA fora da vigência,2022-10-09 00:00:00+00:00
+C029,Registrar justificativa,2022-11-22 00:00:00+00:00
+C029,Encaminhar à instrução,2022-11-22 00:00:00+00:00
+C029,Emitir parecer jurídico,2022-12-01 00:00:00+00:00
+C029,Emitir parecer técnico,2022-12-16 00:00:00+00:00
+C029,Aprovar aditivo,2022-12-17 00:00:00+00:00
+C029,Assinar TA fora da vigência,2022-12-25 00:00:00+00:00
+C029,Publicar extrato,2022-12-31 00:00:00+00:00
+C030,Registrar justificativa,2022-03-11 00:00:00+00:00
+C030,Encaminhar à instrução,2022-03-12 00:00:00+00:00
+C030,Emitir parecer jurídico,2022-03-27 00:00:00+00:00
+C030,Emitir parecer técnico,2022-03-30 00:00:00+00:00
+C030,Aprovar aditivo,2022-03-31 00:00:00+00:00
+C030,Assinar TA fora da vigência,2022-04-01 00:00:00+00:00
+C030,Publicar extrato,2022-04-06 00:00:00+00:00
+C031,Registrar justificativa,2022-07-13 00:00:00+00:00
+C031,Encaminhar à instrução,2022-07-13 00:00:00+00:00
+C031,Emitir parecer jurídico,2022-07-22 00:00:00+00:00
+C031,Emitir parecer técnico,2022-07-29 00:00:00+00:00
+C031,Devolver para ajuste,2022-07-31 00:00:00+00:00
+C031,Encaminhar à instrução,2022-07-31 00:00:00+00:00
+C031,Emitir parecer técnico,2022-08-09 00:00:00+00:00
+C031,Emitir parecer jurídico,2022-08-19 00:00:00+00:00
+C031,Aprovar aditivo,2022-08-23 00:00:00+00:00
+C031,Assinar TA na vigência,2022-08-30 00:00:00+00:00
+C031,Publicar extrato,2022-09-06 00:00:00+00:00
+C032,Registrar justificativa,2022-01-27 00:00:00+00:00
+C032,Encaminhar à instrução,2022-01-27 00:00:00+00:00
+C032,Emitir parecer jurídico,2022-02-09 00:00:00+00:00
+C032,Emitir parecer técnico,2022-02-15 00:00:00+00:00
+C032,Devolver para ajuste,2022-02-18 00:00:00+00:00
+C032,Encaminhar à instrução,2022-02-18 00:00:00+00:00
+C032,Emitir parecer técnico,2022-03-01 00:00:00+00:00
+C032,Emitir parecer jurídico,2022-03-13 00:00:00+00:00
+C032,Aprovar aditivo,2022-03-15 00:00:00+00:00
+C032,Assinar TA fora da vigência,2022-03-21 00:00:00+00:00
+C032,Publicar extrato,2022-03-27 00:00:00+00:00
+C033,Registrar justificativa,2022-04-30 00:00:00+00:00
+C033,Encaminhar à instrução,2022-05-01 00:00:00+00:00
+C033,Emitir parecer jurídico,2022-05-17 00:00:00+00:00
+C033,Emitir parecer técnico,2022-05-25 00:00:00+00:00
+C033,Aprovar aditivo,2022-05-26 00:00:00+00:00
+C033,Assinar TA na vigência,2022-06-03 00:00:00+00:00
+C033,Publicar extrato,2022-06-05 00:00:00+00:00
+C034,Registrar justificativa,2022-02-24 00:00:00+00:00
+C034,Encaminhar à instrução,2022-02-24 00:00:00+00:00
+C034,Emitir parecer jurídico,2022-03-03 00:00:00+00:00
+C034,Emitir parecer técnico,2022-03-13 00:00:00+00:00
+C034,Aprovar aditivo,2022-03-18 00:00:00+00:00
+C034,Assinar TA fora da vigência,2022-03-22 00:00:00+00:00
+C034,Publicar extrato,2022-03-30 00:00:00+00:00
+C035,Registrar justificativa,2022-03-29 00:00:00+00:00
+C035,Encaminhar à instrução,2022-03-30 00:00:00+00:00
+C035,Emitir parecer técnico,2022-04-07 00:00:00+00:00
+C035,Emitir parecer jurídico,2022-04-21 00:00:00+00:00
+C035,Aprovar aditivo,2022-04-24 00:00:00+00:00
+C035,Assinar TA na vigência,2022-04-28 00:00:00+00:00
+C035,Publicar extrato,2022-05-02 00:00:00+00:00
+C036,Registrar justificativa,2023-03-05 00:00:00+00:00
+C036,Encaminhar à instrução,2023-03-06 00:00:00+00:00
+C036,Emitir parecer técnico,2023-03-10 00:00:00+00:00
+C036,Emitir parecer jurídico,2023-03-20 00:00:00+00:00
+C036,Aprovar aditivo,2023-03-24 00:00:00+00:00
+C036,Assinar TA fora da vigência,2023-03-30 00:00:00+00:00
+C036,Publicar extrato,2023-04-03 00:00:00+00:00
+C037,Registrar justificativa,2022-04-06 00:00:00+00:00
+C037,Encaminhar à instrução,2022-04-06 00:00:00+00:00
+C037,Emitir parecer técnico,2022-04-12 00:00:00+00:00
+C037,Emitir parecer jurídico,2022-04-24 00:00:00+00:00
+C037,Aprovar aditivo,2022-04-29 00:00:00+00:00
+C037,Assinar TA na vigência,2022-05-07 00:00:00+00:00
+C037,Publicar extrato,2022-05-16 00:00:00+00:00
+C038,Registrar justificativa,2021-11-20 00:00:00+00:00
+C038,Encaminhar à instrução,2021-11-21 00:00:00+00:00
+C038,Emitir parecer técnico,2021-11-29 00:00:00+00:00
+C038,Emitir parecer jurídico,2021-12-02 00:00:00+00:00
+C038,Devolver para ajuste,2021-12-03 00:00:00+00:00
+C038,Encaminhar à instrução,2021-12-03 00:00:00+00:00
+C038,Emitir parecer técnico,2021-12-16 00:00:00+00:00
+C038,Emitir parecer jurídico,2022-01-01 00:00:00+00:00
+C038,Aprovar aditivo,2022-01-06 00:00:00+00:00
+C038,Assinar TA na vigência,2022-01-10 00:00:00+00:00
+C038,Publicar extrato,2022-01-13 00:00:00+00:00
+C039,Registrar justificativa,2022-01-05 00:00:00+00:00
+C039,Encaminhar à instrução,2022-01-05 00:00:00+00:00
+C039,Emitir parecer jurídico,2022-01-15 00:00:00+00:00
+C039,Emitir parecer técnico,2022-01-28 00:00:00+00:00
+C039,Aprovar aditivo,2022-02-01 00:00:00+00:00
+C039,Publicar extrato,2022-02-06 00:00:00+00:00
+C039,Assinar TA fora da vigência,2022-02-07 00:00:00+00:00
+C040,Registrar justificativa,2022-10-14 00:00:00+00:00
+C040,Encaminhar à instrução,2022-10-14 00:00:00+00:00
+C040,Emitir parecer jurídico,2022-10-24 00:00:00+00:00
+C040,Emitir parecer técnico,2022-11-02 00:00:00+00:00
+C040,Aprovar aditivo,2022-11-06 00:00:00+00:00
+C040,Assinar TA fora da vigência,2022-11-09 00:00:00+00:00
+C040,Publicar extrato,2022-11-19 00:00:00+00:00
+C041,Registrar justificativa,2023-05-13 00:00:00+00:00
+C041,Encaminhar à instrução,2023-05-13 00:00:00+00:00
+C041,Emitir parecer jurídico,2023-05-30 00:00:00+00:00
+C041,Emitir parecer técnico,2023-06-05 00:00:00+00:00
+C041,Aprovar aditivo,2023-06-09 00:00:00+00:00
+C041,Assinar TA fora da vigência,2023-06-15 00:00:00+00:00
+C041,Publicar extrato,2023-06-20 00:00:00+00:00
+C042,Registrar justificativa,2022-10-16 00:00:00+00:00
+C042,Encaminhar à instrução,2022-10-17 00:00:00+00:00
+C042,Emitir parecer técnico,2022-10-26 00:00:00+00:00
+C042,Emitir parecer jurídico,2022-10-30 00:00:00+00:00
+C042,Aprovar aditivo,2022-11-02 00:00:00+00:00
+C042,Assinar TA fora da vigência,2022-11-09 00:00:00+00:00
+C042,Publicar extrato,2022-11-11 00:00:00+00:00
+C043,Registrar justificativa,2022-02-18 00:00:00+00:00
+C043,Encaminhar à instrução,2022-02-18 00:00:00+00:00
+C043,Emitir parecer técnico,2022-03-02 00:00:00+00:00
+C043,Emitir parecer jurídico,2022-03-08 00:00:00+00:00
+C043,Devolver para ajuste,2022-03-12 00:00:00+00:00
+C043,Encaminhar à instrução,2022-03-12 00:00:00+00:00
+C043,Emitir parecer jurídico,2022-03-22 00:00:00+00:00
+C043,Emitir parecer técnico,2022-03-25 00:00:00+00:00
+C043,Aprovar aditivo,2022-03-30 00:00:00+00:00
+C043,Assinar TA fora da vigência,2022-04-03 00:00:00+00:00
+C043,Publicar extrato,2022-04-13 00:00:00+00:00
+C044,Registrar justificativa,2022-12-29 00:00:00+00:00
+C044,Encaminhar à instrução,2022-12-30 00:00:00+00:00
+C044,Emitir parecer jurídico,2023-01-10 00:00:00+00:00
+C044,Emitir parecer técnico,2023-01-19 00:00:00+00:00
+C044,Aprovar aditivo,2023-01-23 00:00:00+00:00
+C044,Assinar TA fora da vigência,2023-01-26 00:00:00+00:00
+C044,Publicar extrato,2023-01-30 00:00:00+00:00
+C045,Registrar justificativa,2022-07-01 00:00:00+00:00
+C045,Encaminhar à instrução,2022-07-01 00:00:00+00:00
+C045,Emitir parecer jurídico,2022-07-05 00:00:00+00:00
+C045,Emitir parecer técnico,2022-07-11 00:00:00+00:00
+C045,Aprovar aditivo,2022-07-16 00:00:00+00:00
+C045,Assinar TA fora da vigência,2022-07-24 00:00:00+00:00
+C045,Publicar extrato,2022-07-29 00:00:00+00:00
+C046,Registrar justificativa,2022-09-30 00:00:00+00:00
+C046,Encaminhar à instrução,2022-09-30 00:00:00+00:00
+C046,Emitir parecer jurídico,2022-10-09 00:00:00+00:00
+C046,Emitir parecer técnico,2022-10-17 00:00:00+00:00
+C046,Aprovar aditivo,2022-10-22 00:00:00+00:00
+C046,Assinar TA na vigência,2022-10-23 00:00:00+00:00
+C046,Publicar extrato,2022-10-29 00:00:00+00:00
+C047,Registrar justificativa,2023-01-20 00:00:00+00:00
+C047,Encaminhar à instrução,2023-01-21 00:00:00+00:00
+C047,Emitir parecer técnico,2023-01-25 00:00:00+00:00
+C047,Emitir parecer jurídico,2023-02-13 00:00:00+00:00
+C047,Aprovar aditivo,2023-02-17 00:00:00+00:00
+C047,Assinar TA na vigência,2023-02-20 00:00:00+00:00
+C047,Publicar extrato,2023-02-28 00:00:00+00:00
+C048,Registrar justificativa,2023-05-09 00:00:00+00:00
+C048,Encaminhar à instrução,2023-05-09 00:00:00+00:00
+C048,Emitir parecer jurídico,2023-05-21 00:00:00+00:00
+C048,Emitir parecer técnico,2023-06-01 00:00:00+00:00
+C048,Devolver para ajuste,2023-06-04 00:00:00+00:00
+C048,Encaminhar à instrução,2023-06-05 00:00:00+00:00
+C048,Emitir parecer jurídico,2023-06-15 00:00:00+00:00
+C048,Emitir parecer técnico,2023-06-22 00:00:00+00:00
+C048,Aprovar aditivo,2023-06-24 00:00:00+00:00
+C048,Assinar TA fora da vigência,2023-07-01 00:00:00+00:00
+C048,Publicar extrato,2023-07-06 00:00:00+00:00
+C049,Registrar justificativa,2022-08-15 00:00:00+00:00
+C049,Encaminhar à instrução,2022-08-16 00:00:00+00:00
+C049,Emitir parecer técnico,2022-08-26 00:00:00+00:00
+C049,Emitir parecer jurídico,2022-09-03 00:00:00+00:00
+C049,Aprovar aditivo,2022-09-05 00:00:00+00:00
+C049,Assinar TA na vigência,2022-09-13 00:00:00+00:00
+C049,Publicar extrato,2022-09-19 00:00:00+00:00
+C050,Registrar justificativa,2022-05-31 00:00:00+00:00
+C050,Encaminhar à instrução,2022-06-01 00:00:00+00:00
+C050,Emitir parecer jurídico,2022-06-11 00:00:00+00:00
+C050,Emitir parecer técnico,2022-06-25 00:00:00+00:00
+C050,Aprovar aditivo,2022-06-26 00:00:00+00:00
+C050,Assinar TA fora da vigência,2022-07-02 00:00:00+00:00
+C050,Publicar extrato,2022-07-06 00:00:00+00:00
+C051,Registrar justificativa,2022-02-28 00:00:00+00:00
+C051,Encaminhar à instrução,2022-02-28 00:00:00+00:00
+C051,Emitir parecer jurídico,2022-03-13 00:00:00+00:00
+C051,Emitir parecer técnico,2022-03-23 00:00:00+00:00
+C051,Devolver para ajuste,2022-03-27 00:00:00+00:00
+C051,Encaminhar à instrução,2022-03-28 00:00:00+00:00
+C051,Emitir parecer técnico,2022-04-12 00:00:00+00:00
+C051,Emitir parecer jurídico,2022-04-19 00:00:00+00:00
+C051,Aprovar aditivo,2022-04-22 00:00:00+00:00
+C051,Assinar TA fora da vigência,2022-04-30 00:00:00+00:00
+C051,Publicar extrato,2022-05-07 00:00:00+00:00
+C052,Registrar justificativa,2022-09-07 00:00:00+00:00
+C052,Encaminhar à instrução,2022-09-08 00:00:00+00:00
+C052,Emitir parecer técnico,2022-09-11 00:00:00+00:00
+C052,Emitir parecer jurídico,2022-09-15 00:00:00+00:00
+C052,Aprovar aditivo,2022-09-16 00:00:00+00:00
+C052,Assinar TA na vigência,2022-09-24 00:00:00+00:00
+C052,Publicar extrato,2022-09-29 00:00:00+00:00
+C053,Registrar justificativa,2021-12-04 00:00:00+00:00
+C053,Encaminhar à instrução,2021-12-04 00:00:00+00:00
+C053,Emitir parecer técnico,2021-12-16 00:00:00+00:00
+C053,Emitir parecer jurídico,2021-12-19 00:00:00+00:00
+C053,Aprovar aditivo,2021-12-23 00:00:00+00:00
+C053,Assinar TA fora da vigência,2021-12-27 00:00:00+00:00
+C053,Publicar extrato,2022-01-04 00:00:00+00:00
+C054,Registrar justificativa,2022-08-27 00:00:00+00:00
+C054,Encaminhar à instrução,2022-08-28 00:00:00+00:00
+C054,Emitir parecer técnico,2022-09-09 00:00:00+00:00
+C054,Emitir parecer jurídico,2022-09-19 00:00:00+00:00
+C054,Devolver para ajuste,2022-09-22 00:00:00+00:00
+C054,Encaminhar à instrução,2022-09-23 00:00:00+00:00
+C054,Emitir parecer jurídico,2022-09-28 00:00:00+00:00
+C054,Emitir parecer técnico,2022-10-13 00:00:00+00:00
+C054,Devolver para ajuste,2022-10-14 00:00:00+00:00
+C054,Encaminhar à instrução,2022-10-15 00:00:00+00:00
+C054,Emitir parecer jurídico,2022-11-01 00:00:00+00:00
+C054,Emitir parecer técnico,2022-11-15 00:00:00+00:00
+C054,Aprovar aditivo,2022-11-17 00:00:00+00:00
+C054,Assinar TA fora da vigência,2022-11-22 00:00:00+00:00
+C054,Publicar extrato,2022-11-29 00:00:00+00:00
+C055,Registrar justificativa,2021-11-02 00:00:00+00:00
+C055,Encaminhar à instrução,2021-11-02 00:00:00+00:00
+C055,Emitir parecer técnico,2021-11-09 00:00:00+00:00
+C055,Emitir parecer jurídico,2021-11-25 00:00:00+00:00
+C055,Devolver para ajuste,2021-11-27 00:00:00+00:00
+C055,Encaminhar à instrução,2021-11-27 00:00:00+00:00
+C055,Emitir parecer técnico,2021-12-02 00:00:00+00:00
+C055,Emitir parecer jurídico,2021-12-20 00:00:00+00:00
+C055,Aprovar aditivo,2021-12-25 00:00:00+00:00
+C055,Publicar extrato,2021-12-29 00:00:00+00:00
+C055,Assinar TA fora da vigência,2022-01-05 00:00:00+00:00
+C056,Registrar justificativa,2023-05-24 00:00:00+00:00
+C056,Encaminhar à instrução,2023-05-25 00:00:00+00:00
+C056,Emitir parecer técnico,2023-06-03 00:00:00+00:00
+C056,Emitir parecer jurídico,2023-06-10 00:00:00+00:00
+C056,Aprovar aditivo,2023-06-11 00:00:00+00:00
+C056,Assinar TA fora da vigência,2023-06-15 00:00:00+00:00
+C056,Publicar extrato,2023-06-22 00:00:00+00:00
+C057,Registrar justificativa,2023-05-16 00:00:00+00:00
+C057,Encaminhar à instrução,2023-05-17 00:00:00+00:00
+C057,Emitir parecer jurídico,2023-05-30 00:00:00+00:00
+C057,Emitir parecer técnico,2023-06-03 00:00:00+00:00
+C057,Aprovar aditivo,2023-06-07 00:00:00+00:00
+C057,Assinar TA fora da vigência,2023-06-09 00:00:00+00:00
+C057,Publicar extrato,2023-06-18 00:00:00+00:00
+C058,Registrar justificativa,2022-03-15 00:00:00+00:00
+C058,Encaminhar à instrução,2022-03-16 00:00:00+00:00
+C058,Emitir parecer jurídico,2022-03-24 00:00:00+00:00
+C058,Emitir parecer técnico,2022-04-05 00:00:00+00:00
+C058,Aprovar aditivo,2022-04-10 00:00:00+00:00
+C058,Assinar TA fora da vigência,2022-04-13 00:00:00+00:00
+C058,Publicar extrato,2022-04-23 00:00:00+00:00
+C059,Registrar justificativa,2022-04-28 00:00:00+00:00
+C059,Encaminhar à instrução,2022-04-29 00:00:00+00:00
+C059,Emitir parecer técnico,2022-05-05 00:00:00+00:00
+C059,Emitir parecer jurídico,2022-05-24 00:00:00+00:00
+C059,Aprovar aditivo,2022-05-25 00:00:00+00:00
+C059,Assinar TA fora da vigência,2022-06-01 00:00:00+00:00
+C059,Publicar extrato,2022-06-04 00:00:00+00:00
+C060,Registrar justificativa,2022-03-14 00:00:00+00:00
+C060,Encaminhar à instrução,2022-03-14 00:00:00+00:00
+C060,Emitir parecer técnico,2022-03-27 00:00:00+00:00
+C060,Emitir parecer jurídico,2022-03-31 00:00:00+00:00
+C060,Aprovar aditivo,2022-04-01 00:00:00+00:00
+C060,Assinar TA na vigência,2022-04-09 00:00:00+00:00
+C060,Publicar extrato,2022-04-13 00:00:00+00:00
+C061,Registrar justificativa,2021-11-19 00:00:00+00:00
+C061,Encaminhar à instrução,2021-11-19 00:00:00+00:00
+C061,Emitir parecer técnico,2021-11-23 00:00:00+00:00
+C061,Emitir parecer jurídico,2021-12-03 00:00:00+00:00
+C061,Devolver para ajuste,2021-12-05 00:00:00+00:00
+C061,Encaminhar à instrução,2021-12-06 00:00:00+00:00
+C061,Emitir parecer jurídico,2021-12-14 00:00:00+00:00
+C061,Emitir parecer técnico,2021-12-18 00:00:00+00:00
+C061,Aprovar aditivo,2021-12-23 00:00:00+00:00
+C061,Assinar TA fora da vigência,2021-12-30 00:00:00+00:00
+C061,Publicar extrato,2022-01-07 00:00:00+00:00
+C062,Registrar justificativa,2022-06-19 00:00:00+00:00
+C062,Encaminhar à instrução,2022-06-20 00:00:00+00:00
+C062,Emitir parecer jurídico,2022-06-30 00:00:00+00:00
+C062,Emitir parecer técnico,2022-07-05 00:00:00+00:00
+C062,Aprovar aditivo,2022-07-06 00:00:00+00:00
+C062,Assinar TA fora da vigência,2022-07-13 00:00:00+00:00
+C062,Publicar extrato,2022-07-15 00:00:00+00:00
+C063,Registrar justificativa,2022-10-02 00:00:00+00:00
+C063,Encaminhar à instrução,2022-10-02 00:00:00+00:00
+C063,Emitir parecer jurídico,2022-10-18 00:00:00+00:00
+C063,Emitir parecer técnico,2022-10-28 00:00:00+00:00
+C063,Aprovar aditivo,2022-11-01 00:00:00+00:00
+C063,Assinar TA na vigência,2022-11-09 00:00:00+00:00
+C063,Publicar extrato,2022-11-11 00:00:00+00:00
+C064,Registrar justificativa,2023-05-07 00:00:00+00:00
+C064,Encaminhar à instrução,2023-05-07 00:00:00+00:00
+C064,Emitir parecer jurídico,2023-05-15 00:00:00+00:00
+C064,Emitir parecer técnico,2023-05-19 00:00:00+00:00
+C064,Aprovar aditivo,2023-05-21 00:00:00+00:00
+C064,Assinar TA na vigência,2023-05-29 00:00:00+00:00
+C064,Publicar extrato,2023-06-02 00:00:00+00:00
+C065,Registrar justificativa,2021-12-03 00:00:00+00:00
+C065,Encaminhar à instrução,2021-12-04 00:00:00+00:00
+C065,Emitir parecer técnico,2021-12-16 00:00:00+00:00
+C065,Aprovar aditivo,2021-12-18 00:00:00+00:00
+C065,Assinar TA fora da vigência,2021-12-23 00:00:00+00:00
+C065,Publicar extrato,2021-12-30 00:00:00+00:00
+C066,Registrar justificativa,2023-02-26 00:00:00+00:00
+C066,Encaminhar à instrução,2023-02-27 00:00:00+00:00
+C066,Emitir parecer técnico,2023-03-13 00:00:00+00:00
+C066,Emitir parecer jurídico,2023-03-17 00:00:00+00:00
+C066,Devolver para ajuste,2023-03-18 00:00:00+00:00
+C066,Encaminhar à instrução,2023-03-18 00:00:00+00:00
+C066,Emitir parecer técnico,2023-03-31 00:00:00+00:00
+C066,Emitir parecer jurídico,2023-04-03 00:00:00+00:00
+C066,Aprovar aditivo,2023-04-05 00:00:00+00:00
+C066,Assinar TA fora da vigência,2023-04-09 00:00:00+00:00
+C066,Publicar extrato,2023-04-17 00:00:00+00:00
+C067,Registrar justificativa,2022-10-10 00:00:00+00:00
+C067,Encaminhar à instrução,2022-10-10 00:00:00+00:00
+C067,Emitir parecer técnico,2022-10-20 00:00:00+00:00
+C067,Emitir parecer jurídico,2022-11-06 00:00:00+00:00
+C067,Aprovar aditivo,2022-11-07 00:00:00+00:00
+C067,Assinar TA na vigência,2022-11-10 00:00:00+00:00
+C067,Publicar extrato,2022-11-15 00:00:00+00:00
+C068,Registrar justificativa,2021-11-09 00:00:00+00:00
+C068,Encaminhar à instrução,2021-11-10 00:00:00+00:00
+C068,Emitir parecer jurídico,2021-11-15 00:00:00+00:00
+C068,Emitir parecer técnico,2021-11-25 00:00:00+00:00
+C068,Devolver para ajuste,2021-11-26 00:00:00+00:00
+C068,Encaminhar à instrução,2021-11-27 00:00:00+00:00
+C068,Emitir parecer técnico,2021-12-06 00:00:00+00:00
+C068,Emitir parecer jurídico,2021-12-21 00:00:00+00:00
+C068,Assinar TA fora da vigência,2021-12-23 00:00:00+00:00
+C068,Publicar extrato,2021-12-26 00:00:00+00:00
+C069,Registrar justificativa,2022-04-20 00:00:00+00:00
+C069,Encaminhar à instrução,2022-04-20 00:00:00+00:00
+C069,Emitir parecer técnico,2022-04-30 00:00:00+00:00
+C069,Emitir parecer jurídico,2022-05-18 00:00:00+00:00
+C069,Devolver para ajuste,2022-05-19 00:00:00+00:00
+C069,Encaminhar à instrução,2022-05-19 00:00:00+00:00
+C069,Emitir parecer técnico,2022-05-28 00:00:00+00:00
+C069,Emitir parecer jurídico,2022-06-07 00:00:00+00:00
+C069,Aprovar aditivo,2022-06-11 00:00:00+00:00
+C069,Publicar extrato,2022-06-17 00:00:00+00:00
+C069,Assinar TA fora da vigência,2022-06-18 00:00:00+00:00
+C070,Registrar justificativa,2022-09-05 00:00:00+00:00
+C070,Encaminhar à instrução,2022-09-06 00:00:00+00:00
+C070,Emitir parecer técnico,2022-09-11 00:00:00+00:00
+C070,Emitir parecer jurídico,2022-09-27 00:00:00+00:00
+C070,Aprovar aditivo,2022-10-02 00:00:00+00:00
+C070,Assinar TA na vigência,2022-10-09 00:00:00+00:00
+C070,Publicar extrato,2022-10-19 00:00:00+00:00
+C071,Registrar justificativa,2021-12-21 00:00:00+00:00
+C071,Encaminhar à instrução,2021-12-21 00:00:00+00:00
+C071,Emitir parecer técnico,2021-12-26 00:00:00+00:00
+C071,Emitir parecer jurídico,2022-01-12 00:00:00+00:00
+C071,Aprovar aditivo,2022-01-16 00:00:00+00:00
+C071,Publicar extrato,2022-01-22 00:00:00+00:00
+C071,Assinar TA na vigência,2022-01-28 00:00:00+00:00
+C072,Registrar justificativa,2022-03-23 00:00:00+00:00
+C072,Encaminhar à instrução,2022-03-24 00:00:00+00:00
+C072,Emitir parecer técnico,2022-04-03 00:00:00+00:00
+C072,Emitir parecer jurídico,2022-04-21 00:00:00+00:00
+C072,Aprovar aditivo,2022-04-24 00:00:00+00:00
+C072,Assinar TA na vigência,2022-04-27 00:00:00+00:00
+C072,Publicar extrato,2022-05-02 00:00:00+00:00
+C073,Registrar justificativa,2023-05-17 00:00:00+00:00
+C073,Encaminhar à instrução,2023-05-17 00:00:00+00:00
+C073,Emitir parecer jurídico,2023-05-25 00:00:00+00:00
+C073,Emitir parecer técnico,2023-05-28 00:00:00+00:00
+C073,Aprovar aditivo,2023-06-01 00:00:00+00:00
+C073,Assinar TA na vigência,2023-06-08 00:00:00+00:00
+C073,Publicar extrato,2023-06-13 00:00:00+00:00
+C074,Registrar justificativa,2022-08-10 00:00:00+00:00
+C074,Encaminhar à instrução,2022-08-11 00:00:00+00:00
+C074,Emitir parecer jurídico,2022-08-25 00:00:00+00:00
+C074,Emitir parecer técnico,2022-09-01 00:00:00+00:00
+C074,Aprovar aditivo,2022-09-03 00:00:00+00:00
+C074,Assinar TA fora da vigência,2022-09-07 00:00:00+00:00
+C074,Publicar extrato,2022-09-15 00:00:00+00:00
+C075,Registrar justificativa,2022-07-06 00:00:00+00:00
+C075,Encaminhar à instrução,2022-07-06 00:00:00+00:00
+C075,Emitir parecer jurídico,2022-07-20 00:00:00+00:00
+C075,Emitir parecer técnico,2022-07-27 00:00:00+00:00
+C075,Aprovar aditivo,2022-07-28 00:00:00+00:00
+C075,Assinar TA na vigência,2022-07-30 00:00:00+00:00
+C075,Publicar extrato,2022-08-01 00:00:00+00:00
+C076,Registrar justificativa,2022-07-26 00:00:00+00:00
+C076,Encaminhar à instrução,2022-07-26 00:00:00+00:00
+C076,Emitir parecer técnico,2022-08-03 00:00:00+00:00
+C076,Emitir parecer jurídico,2022-08-09 00:00:00+00:00
+C076,Aprovar aditivo,2022-08-12 00:00:00+00:00
+C076,Assinar TA na vigência,2022-08-18 00:00:00+00:00
+C076,Publicar extrato,2022-08-23 00:00:00+00:00
+C077,Registrar justificativa,2023-06-20 00:00:00+00:00
+C077,Encaminhar à instrução,2023-06-21 00:00:00+00:00
+C077,Emitir parecer jurídico,2023-07-05 00:00:00+00:00
+C077,Emitir parecer técnico,2023-07-10 00:00:00+00:00
+C077,Aprovar aditivo,2023-07-12 00:00:00+00:00
+C077,Assinar TA na vigência,2023-07-16 00:00:00+00:00
+C077,Publicar extrato,2023-07-24 00:00:00+00:00
+C078,Registrar justificativa,2021-12-30 00:00:00+00:00
+C078,Encaminhar à instrução,2021-12-30 00:00:00+00:00
+C078,Emitir parecer técnico,2022-01-12 00:00:00+00:00
+C078,Emitir parecer jurídico,2022-01-16 00:00:00+00:00
+C078,Aprovar aditivo,2022-01-20 00:00:00+00:00
+C078,Assinar TA na vigência,2022-01-24 00:00:00+00:00
+C078,Publicar extrato,2022-01-29 00:00:00+00:00
+C079,Registrar justificativa,2023-01-02 00:00:00+00:00
+C079,Encaminhar à instrução,2023-01-02 00:00:00+00:00
+C079,Emitir parecer técnico,2023-01-16 00:00:00+00:00
+C079,Emitir parecer jurídico,2023-02-02 00:00:00+00:00
+C079,Aprovar aditivo,2023-02-06 00:00:00+00:00
+C079,Assinar TA fora da vigência,2023-02-10 00:00:00+00:00
+C079,Publicar extrato,2023-02-16 00:00:00+00:00
+C080,Registrar justificativa,2023-01-07 00:00:00+00:00
+C080,Encaminhar à instrução,2023-01-08 00:00:00+00:00
+C080,Emitir parecer técnico,2023-01-20 00:00:00+00:00
+C080,Emitir parecer jurídico,2023-01-28 00:00:00+00:00
+C080,Aprovar aditivo,2023-01-30 00:00:00+00:00
+C080,Publicar extrato,2023-02-03 00:00:00+00:00
+C080,Assinar TA fora da vigência,2023-02-06 00:00:00+00:00
+C081,Registrar justificativa,2023-01-29 00:00:00+00:00
+C081,Encaminhar à instrução,2023-01-30 00:00:00+00:00
+C081,Emitir parecer técnico,2023-02-10 00:00:00+00:00
+C081,Emitir parecer jurídico,2023-02-14 00:00:00+00:00
+C081,Aprovar aditivo,2023-02-15 00:00:00+00:00
+C081,Assinar TA na vigência,2023-02-22 00:00:00+00:00
+C081,Publicar extrato,2023-03-02 00:00:00+00:00
+C082,Registrar justificativa,2022-08-18 00:00:00+00:00
+C082,Encaminhar à instrução,2022-08-18 00:00:00+00:00
+C082,Emitir parecer jurídico,2022-08-24 00:00:00+00:00
+C082,Emitir parecer técnico,2022-09-08 00:00:00+00:00
+C082,Aprovar aditivo,2022-09-13 00:00:00+00:00
+C082,Assinar TA fora da vigência,2022-09-21 00:00:00+00:00
+C082,Publicar extrato,2022-09-28 00:00:00+00:00
+C083,Registrar justificativa,2022-12-16 00:00:00+00:00
+C083,Encaminhar à instrução,2022-12-17 00:00:00+00:00
+C083,Emitir parecer técnico,2022-12-26 00:00:00+00:00
+C083,Emitir parecer jurídico,2023-01-14 00:00:00+00:00
+C083,Aprovar aditivo,2023-01-15 00:00:00+00:00
+C083,Assinar TA fora da vigência,2023-01-19 00:00:00+00:00
+C083,Publicar extrato,2023-01-21 00:00:00+00:00
+C084,Registrar justificativa,2022-12-24 00:00:00+00:00
+C084,Encaminhar à instrução,2022-12-25 00:00:00+00:00
+C084,Emitir parecer jurídico,2022-12-31 00:00:00+00:00
+C084,Emitir parecer técnico,2023-01-03 00:00:00+00:00
+C084,Aprovar aditivo,2023-01-04 00:00:00+00:00
+C084,Assinar TA fora da vigência,2023-01-11 00:00:00+00:00
+C084,Publicar extrato,2023-01-18 00:00:00+00:00
+C085,Registrar justificativa,2023-03-24 00:00:00+00:00
+C085,Encaminhar à instrução,2023-03-24 00:00:00+00:00
+C085,Emitir parecer jurídico,2023-03-27 00:00:00+00:00
+C085,Emitir parecer técnico,2023-04-07 00:00:00+00:00
+C085,Devolver para ajuste,2023-04-09 00:00:00+00:00
+C085,Encaminhar à instrução,2023-04-10 00:00:00+00:00
+C085,Emitir parecer jurídico,2023-04-24 00:00:00+00:00
+C085,Emitir parecer técnico,2023-05-02 00:00:00+00:00
+C085,Aprovar aditivo,2023-05-03 00:00:00+00:00
+C085,Assinar TA fora da vigência,2023-05-08 00:00:00+00:00
+C085,Publicar extrato,2023-05-12 00:00:00+00:00
+C086,Registrar justificativa,2022-05-30 00:00:00+00:00
+C086,Encaminhar à instrução,2022-05-30 00:00:00+00:00
+C086,Emitir parecer técnico,2022-06-06 00:00:00+00:00
+C086,Emitir parecer jurídico,2022-06-13 00:00:00+00:00
+C086,Aprovar aditivo,2022-06-18 00:00:00+00:00
+C086,Assinar TA na vigência,2022-06-19 00:00:00+00:00
+C086,Publicar extrato,2022-06-25 00:00:00+00:00
+C087,Registrar justificativa,2021-11-15 00:00:00+00:00
+C087,Encaminhar à instrução,2021-11-16 00:00:00+00:00
+C087,Emitir parecer jurídico,2021-11-24 00:00:00+00:00
+C087,Emitir parecer técnico,2021-12-08 00:00:00+00:00
+C087,Aprovar aditivo,2021-12-12 00:00:00+00:00
+C087,Assinar TA fora da vigência,2021-12-17 00:00:00+00:00
+C087,Publicar extrato,2021-12-22 00:00:00+00:00
+C088,Registrar justificativa,2022-03-27 00:00:00+00:00
+C088,Encaminhar à instrução,2022-03-28 00:00:00+00:00
+C088,Emitir parecer técnico,2022-04-05 00:00:00+00:00
+C088,Emitir parecer jurídico,2022-04-17 00:00:00+00:00
+C088,Aprovar aditivo,2022-04-19 00:00:00+00:00
+C088,Assinar TA na vigência,2022-04-27 00:00:00+00:00
+C088,Publicar extrato,2022-05-07 00:00:00+00:00
+C089,Registrar justificativa,2022-11-02 00:00:00+00:00
+C089,Encaminhar à instrução,2022-11-02 00:00:00+00:00
+C089,Emitir parecer técnico,2022-11-10 00:00:00+00:00
+C089,Aprovar aditivo,2022-11-14 00:00:00+00:00
+C089,Assinar TA na vigência,2022-11-21 00:00:00+00:00
+C089,Publicar extrato,2022-11-29 00:00:00+00:00
+C090,Registrar justificativa,2022-10-11 00:00:00+00:00
+C090,Encaminhar à instrução,2022-10-12 00:00:00+00:00
+C090,Emitir parecer técnico,2022-10-20 00:00:00+00:00
+C090,Emitir parecer jurídico,2022-11-03 00:00:00+00:00
+C090,Aprovar aditivo,2022-11-07 00:00:00+00:00
+C090,Assinar TA na vigência,2022-11-10 00:00:00+00:00
+C090,Publicar extrato,2022-11-14 00:00:00+00:00
+C091,Registrar justificativa,2022-06-24 00:00:00+00:00
+C091,Encaminhar à instrução,2022-06-25 00:00:00+00:00
+C091,Emitir parecer técnico,2022-07-06 00:00:00+00:00
+C091,Emitir parecer jurídico,2022-07-20 00:00:00+00:00
+C091,Aprovar aditivo,2022-07-25 00:00:00+00:00
+C091,Assinar TA na vigência,2022-07-27 00:00:00+00:00
+C091,Publicar extrato,2022-08-04 00:00:00+00:00
+C092,Registrar justificativa,2022-10-17 00:00:00+00:00
+C092,Encaminhar à instrução,2022-10-17 00:00:00+00:00
+C092,Emitir parecer jurídico,2022-11-02 00:00:00+00:00
+C092,Emitir parecer técnico,2022-11-17 00:00:00+00:00
+C092,Aprovar aditivo,2022-11-20 00:00:00+00:00
+C092,Assinar TA na vigência,2022-11-25 00:00:00+00:00
+C092,Publicar extrato,2022-12-03 00:00:00+00:00
+C093,Registrar justificativa,2022-06-24 00:00:00+00:00
+C093,Encaminhar à instrução,2022-06-25 00:00:00+00:00
+C093,Emitir parecer jurídico,2022-07-01 00:00:00+00:00
+C093,Emitir parecer técnico,2022-07-11 00:00:00+00:00
+C093,Aprovar aditivo,2022-07-16 00:00:00+00:00
+C093,Assinar TA fora da vigência,2022-07-21 00:00:00+00:00
+C093,Publicar extrato,2022-07-27 00:00:00+00:00
+C094,Registrar justificativa,2022-05-20 00:00:00+00:00
+C094,Encaminhar à instrução,2022-05-20 00:00:00+00:00
+C094,Emitir parecer técnico,2022-05-26 00:00:00+00:00
+C094,Emitir parecer jurídico,2022-06-08 00:00:00+00:00
+C094,Aprovar aditivo,2022-06-10 00:00:00+00:00
+C094,Publicar extrato,2022-06-20 00:00:00+00:00
+C094,Assinar TA fora da vigência,2022-06-28 00:00:00+00:00
+C095,Registrar justificativa,2022-04-20 00:00:00+00:00
+C095,Encaminhar à instrução,2022-04-20 00:00:00+00:00
+C095,Emitir parecer jurídico,2022-05-05 00:00:00+00:00
+C095,Emitir parecer técnico,2022-05-16 00:00:00+00:00
+C095,Assinar TA fora da vigência,2022-05-21 00:00:00+00:00
+C095,Publicar extrato,2022-05-28 00:00:00+00:00
+C096,Registrar justificativa,2023-03-12 00:00:00+00:00
+C096,Encaminhar à instrução,2023-03-13 00:00:00+00:00
+C096,Emitir parecer técnico,2023-03-19 00:00:00+00:00
+C096,Emitir parecer jurídico,2023-04-06 00:00:00+00:00
+C096,Aprovar aditivo,2023-04-08 00:00:00+00:00
+C096,Assinar TA fora da vigência,2023-04-16 00:00:00+00:00
+C096,Publicar extrato,2023-04-23 00:00:00+00:00
+C097,Registrar justificativa,2023-05-15 00:00:00+00:00
+C097,Encaminhar à instrução,2023-05-16 00:00:00+00:00
+C097,Emitir parecer jurídico,2023-05-23 00:00:00+00:00
+C097,Emitir parecer técnico,2023-05-29 00:00:00+00:00
+C097,Aprovar aditivo,2023-05-31 00:00:00+00:00
+C097,Assinar TA fora da vigência,2023-06-08 00:00:00+00:00
+C097,Publicar extrato,2023-06-16 00:00:00+00:00
+C098,Registrar justificativa,2023-05-24 00:00:00+00:00
+C098,Encaminhar à instrução,2023-05-24 00:00:00+00:00
+C098,Emitir parecer jurídico,2023-05-30 00:00:00+00:00
+C098,Emitir parecer técnico,2023-06-06 00:00:00+00:00
+C098,Aprovar aditivo,2023-06-07 00:00:00+00:00
+C098,Assinar TA fora da vigência,2023-06-10 00:00:00+00:00
+C098,Publicar extrato,2023-06-13 00:00:00+00:00
+C099,Registrar justificativa,2022-10-05 00:00:00+00:00
+C099,Encaminhar à instrução,2022-10-06 00:00:00+00:00
+C099,Emitir parecer jurídico,2022-10-24 00:00:00+00:00
+C099,Emitir parecer técnico,2022-11-05 00:00:00+00:00
+C099,Aprovar aditivo,2022-11-10 00:00:00+00:00
+C099,Assinar TA fora da vigência,2022-11-13 00:00:00+00:00
+C099,Publicar extrato,2022-11-20 00:00:00+00:00
+C100,Registrar justificativa,2023-03-03 00:00:00+00:00
+C100,Encaminhar à instrução,2023-03-04 00:00:00+00:00
+C100,Emitir parecer técnico,2023-03-10 00:00:00+00:00
+C100,Emitir parecer jurídico,2023-03-18 00:00:00+00:00
+C100,Devolver para ajuste,2023-03-22 00:00:00+00:00
+C100,Encaminhar à instrução,2023-03-22 00:00:00+00:00
+C100,Emitir parecer técnico,2023-03-25 00:00:00+00:00
+C100,Emitir parecer jurídico,2023-04-03 00:00:00+00:00
+C100,Aprovar aditivo,2023-04-07 00:00:00+00:00
+C100,Assinar TA fora da vigência,2023-04-12 00:00:00+00:00
+C100,Publicar extrato,2023-04-22 00:00:00+00:00
+C101,Registrar justificativa,2023-01-19 00:00:00+00:00
+C101,Encaminhar à instrução,2023-01-20 00:00:00+00:00
+C101,Emitir parecer jurídico,2023-01-26 00:00:00+00:00
+C101,Emitir parecer técnico,2023-02-06 00:00:00+00:00
+C101,Aprovar aditivo,2023-02-09 00:00:00+00:00
+C101,Assinar TA fora da vigência,2023-02-13 00:00:00+00:00
+C101,Publicar extrato,2023-02-21 00:00:00+00:00
+C102,Registrar justificativa,2022-08-14 00:00:00+00:00
+C102,Encaminhar à instrução,2022-08-15 00:00:00+00:00
+C102,Emitir parecer técnico,2022-08-29 00:00:00+00:00
+C102,Emitir parecer jurídico,2022-09-02 00:00:00+00:00
+C102,Aprovar aditivo,2022-09-06 00:00:00+00:00
+C102,Assinar TA fora da vigência,2022-09-09 00:00:00+00:00
+C102,Publicar extrato,2022-09-17 00:00:00+00:00
+C103,Registrar justificativa,2022-01-10 00:00:00+00:00
+C103,Encaminhar à instrução,2022-01-11 00:00:00+00:00
+C103,Emitir parecer técnico,2022-01-25 00:00:00+00:00
+C103,Emitir parecer jurídico,2022-01-28 00:00:00+00:00
+C103,Aprovar aditivo,2022-01-29 00:00:00+00:00
+C103,Assinar TA fora da vigência,2022-02-01 00:00:00+00:00
+C103,Publicar extrato,2022-02-06 00:00:00+00:00
+C104,Registrar justificativa,2022-11-22 00:00:00+00:00
+C104,Encaminhar à instrução,2022-11-22 00:00:00+00:00
+C104,Emitir parecer técnico,2022-12-07 00:00:00+00:00
+C104,Emitir parecer jurídico,2022-12-10 00:00:00+00:00
+C104,Aprovar aditivo,2022-12-12 00:00:00+00:00
+C104,Assinar TA na vigência,2022-12-15 00:00:00+00:00
+C104,Publicar extrato,2022-12-20 00:00:00+00:00
+C105,Registrar justificativa,2023-04-02 00:00:00+00:00
+C105,Encaminhar à instrução,2023-04-02 00:00:00+00:00
+C105,Emitir parecer técnico,2023-04-15 00:00:00+00:00
+C105,Emitir parecer jurídico,2023-04-23 00:00:00+00:00
+C105,Aprovar aditivo,2023-04-24 00:00:00+00:00
+C105,Assinar TA fora da vigência,2023-05-01 00:00:00+00:00
+C105,Publicar extrato,2023-05-04 00:00:00+00:00
+C106,Registrar justificativa,2023-02-17 00:00:00+00:00
+C106,Encaminhar à instrução,2023-02-18 00:00:00+00:00
+C106,Emitir parecer técnico,2023-02-26 00:00:00+00:00
+C106,Emitir parecer jurídico,2023-03-13 00:00:00+00:00
+C106,Aprovar aditivo,2023-03-17 00:00:00+00:00
+C106,Assinar TA fora da vigência,2023-03-20 00:00:00+00:00
+C106,Publicar extrato,2023-03-26 00:00:00+00:00
+C107,Registrar justificativa,2023-06-17 00:00:00+00:00
+C107,Encaminhar à instrução,2023-06-18 00:00:00+00:00
+C107,Emitir parecer técnico,2023-06-21 00:00:00+00:00
+C107,Aprovar aditivo,2023-06-24 00:00:00+00:00
+C107,Assinar TA fora da vigência,2023-06-27 00:00:00+00:00
+C107,Publicar extrato,2023-07-05 00:00:00+00:00
+C108,Registrar justificativa,2022-02-28 00:00:00+00:00
+C108,Encaminhar à instrução,2022-03-01 00:00:00+00:00
+C108,Emitir parecer técnico,2022-03-10 00:00:00+00:00
+C108,Emitir parecer jurídico,2022-03-16 00:00:00+00:00
+C108,Aprovar aditivo,2022-03-18 00:00:00+00:00
+C108,Assinar TA fora da vigência,2022-03-21 00:00:00+00:00
+C108,Publicar extrato,2022-03-25 00:00:00+00:00
+C109,Registrar justificativa,2022-05-28 00:00:00+00:00
+C109,Encaminhar à instrução,2022-05-29 00:00:00+00:00
+C109,Emitir parecer técnico,2022-06-03 00:00:00+00:00
+C109,Emitir parecer jurídico,2022-06-17 00:00:00+00:00
+C109,Aprovar aditivo,2022-06-21 00:00:00+00:00
+C109,Assinar TA fora da vigência,2022-06-29 00:00:00+00:00
+C109,Publicar extrato,2022-07-07 00:00:00+00:00
+C110,Registrar justificativa,2022-02-26 00:00:00+00:00
+C110,Encaminhar à instrução,2022-02-26 00:00:00+00:00
+C110,Emitir parecer técnico,2022-03-08 00:00:00+00:00
+C110,Emitir parecer jurídico,2022-03-20 00:00:00+00:00
+C110,Aprovar aditivo,2022-03-24 00:00:00+00:00
+C110,Assinar TA fora da vigência,2022-03-31 00:00:00+00:00
+C110,Publicar extrato,2022-04-03 00:00:00+00:00
+C111,Registrar justificativa,2022-07-25 00:00:00+00:00
+C111,Encaminhar à instrução,2022-07-25 00:00:00+00:00
+C111,Emitir parecer técnico,2022-08-06 00:00:00+00:00
+C111,Emitir parecer jurídico,2022-08-19 00:00:00+00:00
+C111,Aprovar aditivo,2022-08-24 00:00:00+00:00
+C111,Assinar TA fora da vigência,2022-08-30 00:00:00+00:00
+C111,Publicar extrato,2022-09-06 00:00:00+00:00
+C112,Registrar justificativa,2021-12-02 00:00:00+00:00
+C112,Encaminhar à instrução,2021-12-02 00:00:00+00:00
+C112,Emitir parecer jurídico,2021-12-20 00:00:00+00:00
+C112,Emitir parecer técnico,2021-12-27 00:00:00+00:00
+C112,Aprovar aditivo,2021-12-30 00:00:00+00:00
+C112,Assinar TA fora da vigência,2022-01-02 00:00:00+00:00
+C112,Publicar extrato,2022-01-09 00:00:00+00:00
+C113,Registrar justificativa,2023-04-24 00:00:00+00:00
+C113,Encaminhar à instrução,2023-04-25 00:00:00+00:00
+C113,Emitir parecer técnico,2023-04-29 00:00:00+00:00
+C113,Emitir parecer jurídico,2023-05-19 00:00:00+00:00
+C113,Devolver para ajuste,2023-05-23 00:00:00+00:00
+C113,Encaminhar à instrução,2023-05-23 00:00:00+00:00
+C113,Emitir parecer jurídico,2023-06-07 00:00:00+00:00
+C113,Emitir parecer técnico,2023-06-19 00:00:00+00:00
+C113,Aprovar aditivo,2023-06-22 00:00:00+00:00
+C113,Assinar TA fora da vigência,2023-06-29 00:00:00+00:00
+C113,Publicar extrato,2023-07-06 00:00:00+00:00
+C114,Registrar justificativa,2022-08-24 00:00:00+00:00
+C114,Encaminhar à instrução,2022-08-25 00:00:00+00:00
+C114,Emitir parecer jurídico,2022-08-29 00:00:00+00:00
+C114,Emitir parecer técnico,2022-09-12 00:00:00+00:00
+C114,Devolver para ajuste,2022-09-13 00:00:00+00:00
+C114,Encaminhar à instrução,2022-09-13 00:00:00+00:00
+C114,Emitir parecer jurídico,2022-09-30 00:00:00+00:00
+C114,Emitir parecer técnico,2022-10-03 00:00:00+00:00
+C114,Devolver para ajuste,2022-10-04 00:00:00+00:00
+C114,Encaminhar à instrução,2022-10-04 00:00:00+00:00
+C114,Emitir parecer técnico,2022-10-08 00:00:00+00:00
+C114,Emitir parecer jurídico,2022-10-25 00:00:00+00:00
+C114,Aprovar aditivo,2022-10-28 00:00:00+00:00
+C114,Assinar TA fora da vigência,2022-10-31 00:00:00+00:00
+C114,Publicar extrato,2022-11-02 00:00:00+00:00
+C115,Registrar justificativa,2022-11-29 00:00:00+00:00
+C115,Encaminhar à instrução,2022-11-29 00:00:00+00:00
+C115,Emitir parecer técnico,2022-12-09 00:00:00+00:00
+C115,Emitir parecer jurídico,2022-12-20 00:00:00+00:00
+C115,Aprovar aditivo,2022-12-25 00:00:00+00:00
+C115,Assinar TA fora da vigência,2022-12-26 00:00:00+00:00
+C115,Publicar extrato,2023-01-04 00:00:00+00:00
+C116,Registrar justificativa,2022-01-17 00:00:00+00:00
+C116,Encaminhar à instrução,2022-01-18 00:00:00+00:00
+C116,Emitir parecer técnico,2022-01-26 00:00:00+00:00
+C116,Emitir parecer jurídico,2022-01-31 00:00:00+00:00
+C116,Devolver para ajuste,2022-02-04 00:00:00+00:00
+C116,Encaminhar à instrução,2022-02-04 00:00:00+00:00
+C116,Emitir parecer jurídico,2022-02-11 00:00:00+00:00
+C116,Emitir parecer técnico,2022-02-16 00:00:00+00:00
+C116,Aprovar aditivo,2022-02-20 00:00:00+00:00
+C116,Assinar TA fora da vigência,2022-02-21 00:00:00+00:00
+C116,Publicar extrato,2022-02-25 00:00:00+00:00
+C117,Registrar justificativa,2022-11-06 00:00:00+00:00
+C117,Encaminhar à instrução,2022-11-06 00:00:00+00:00
+C117,Emitir parecer técnico,2022-11-21 00:00:00+00:00
+C117,Emitir parecer jurídico,2022-12-05 00:00:00+00:00
+C117,Aprovar aditivo,2022-12-10 00:00:00+00:00
+C117,Assinar TA fora da vigência,2022-12-14 00:00:00+00:00
+C117,Publicar extrato,2022-12-21 00:00:00+00:00
+C118,Registrar justificativa,2022-10-24 00:00:00+00:00
+C118,Encaminhar à instrução,2022-10-24 00:00:00+00:00
+C118,Emitir parecer técnico,2022-10-27 00:00:00+00:00
+C118,Emitir parecer jurídico,2022-11-08 00:00:00+00:00
+C118,Aprovar aditivo,2022-11-10 00:00:00+00:00
+C118,Assinar TA fora da vigência,2022-11-16 00:00:00+00:00
+C118,Publicar extrato,2022-11-21 00:00:00+00:00
+C119,Registrar justificativa,2022-07-02 00:00:00+00:00
+C119,Encaminhar à instrução,2022-07-03 00:00:00+00:00
+C119,Emitir parecer técnico,2022-07-11 00:00:00+00:00
+C119,Emitir parecer jurídico,2022-07-17 00:00:00+00:00
+C119,Devolver para ajuste,2022-07-19 00:00:00+00:00
+C119,Encaminhar à instrução,2022-07-19 00:00:00+00:00
+C119,Emitir parecer técnico,2022-07-29 00:00:00+00:00
+C119,Emitir parecer jurídico,2022-08-05 00:00:00+00:00
+C119,Aprovar aditivo,2022-08-09 00:00:00+00:00
+C119,Publicar extrato,2022-08-19 00:00:00+00:00
+C119,Assinar TA fora da vigência,2022-08-22 00:00:00+00:00
+C120,Registrar justificativa,2022-02-15 00:00:00+00:00
+C120,Encaminhar à instrução,2022-02-16 00:00:00+00:00
+C120,Emitir parecer jurídico,2022-03-02 00:00:00+00:00
+C120,Emitir parecer técnico,2022-03-15 00:00:00+00:00
+C120,Aprovar aditivo,2022-03-17 00:00:00+00:00
+C120,Assinar TA na vigência,2022-03-18 00:00:00+00:00
+C120,Publicar extrato,2022-03-23 00:00:00+00:00
+C121,Registrar justificativa,2023-06-08 00:00:00+00:00
+C121,Encaminhar à instrução,2023-06-08 00:00:00+00:00
+C121,Emitir parecer jurídico,2023-06-12 00:00:00+00:00
+C121,Emitir parecer técnico,2023-06-27 00:00:00+00:00
+C121,Aprovar aditivo,2023-06-29 00:00:00+00:00
+C121,Assinar TA na vigência,2023-07-07 00:00:00+00:00
+C121,Publicar extrato,2023-07-17 00:00:00+00:00
+C122,Registrar justificativa,2021-12-19 00:00:00+00:00
+C122,Encaminhar à instrução,2021-12-19 00:00:00+00:00
+C122,Emitir parecer técnico,2021-12-29 00:00:00+00:00
+C122,Emitir parecer jurídico,2022-01-18 00:00:00+00:00
+C122,Aprovar aditivo,2022-01-23 00:00:00+00:00
+C122,Assinar TA fora da vigência,2022-01-27 00:00:00+00:00
+C122,Publicar extrato,2022-02-02 00:00:00+00:00
+C123,Registrar justificativa,2022-10-04 00:00:00+00:00
+C123,Encaminhar à instrução,2022-10-05 00:00:00+00:00
+C123,Emitir parecer técnico,2022-10-14 00:00:00+00:00
+C123,Emitir parecer jurídico,2022-10-28 00:00:00+00:00
+C123,Aprovar aditivo,2022-10-29 00:00:00+00:00
+C123,Assinar TA fora da vigência,2022-10-31 00:00:00+00:00
+C123,Publicar extrato,2022-11-03 00:00:00+00:00
+C124,Registrar justificativa,2022-11-16 00:00:00+00:00
+C124,Encaminhar à instrução,2022-11-17 00:00:00+00:00
+C124,Emitir parecer jurídico,2022-11-26 00:00:00+00:00
+C124,Emitir parecer técnico,2022-12-01 00:00:00+00:00
+C124,Devolver para ajuste,2022-12-05 00:00:00+00:00
+C124,Encaminhar à instrução,2022-12-06 00:00:00+00:00
+C124,Emitir parecer técnico,2022-12-17 00:00:00+00:00
+C124,Emitir parecer jurídico,2023-01-05 00:00:00+00:00
+C124,Aprovar aditivo,2023-01-06 00:00:00+00:00
+C124,Assinar TA fora da vigência,2023-01-12 00:00:00+00:00
+C124,Publicar extrato,2023-01-18 00:00:00+00:00
+C125,Registrar justificativa,2022-02-08 00:00:00+00:00
+C125,Encaminhar à instrução,2022-02-08 00:00:00+00:00
+C125,Emitir parecer jurídico,2022-02-21 00:00:00+00:00
+C125,Emitir parecer técnico,2022-03-05 00:00:00+00:00
+C125,Devolver para ajuste,2022-03-06 00:00:00+00:00
+C125,Encaminhar à instrução,2022-03-07 00:00:00+00:00
+C125,Emitir parecer técnico,2022-03-17 00:00:00+00:00
+C125,Emitir parecer jurídico,2022-04-05 00:00:00+00:00
+C125,Devolver para ajuste,2022-04-07 00:00:00+00:00
+C125,Encaminhar à instrução,2022-04-08 00:00:00+00:00
+C125,Emitir parecer técnico,2022-04-11 00:00:00+00:00
+C125,Emitir parecer jurídico,2022-04-20 00:00:00+00:00
+C125,Aprovar aditivo,2022-04-25 00:00:00+00:00
+C125,Assinar TA fora da vigência,2022-04-29 00:00:00+00:00
+C125,Publicar extrato,2022-05-08 00:00:00+00:00
+C126,Registrar justificativa,2023-01-01 00:00:00+00:00
+C126,Encaminhar à instrução,2023-01-01 00:00:00+00:00
+C126,Emitir parecer técnico,2023-01-12 00:00:00+00:00
+C126,Emitir parecer jurídico,2023-01-24 00:00:00+00:00
+C126,Aprovar aditivo,2023-01-28 00:00:00+00:00
+C126,Assinar TA fora da vigência,2023-02-05 00:00:00+00:00
+C126,Publicar extrato,2023-02-07 00:00:00+00:00
+C127,Registrar justificativa,2021-10-31 00:00:00+00:00
+C127,Encaminhar à instrução,2021-11-01 00:00:00+00:00
+C127,Emitir parecer técnico,2021-11-16 00:00:00+00:00
+C127,Emitir parecer jurídico,2021-11-28 00:00:00+00:00
+C127,Aprovar aditivo,2021-12-03 00:00:00+00:00
+C127,Assinar TA fora da vigência,2021-12-11 00:00:00+00:00
+C127,Publicar extrato,2021-12-20 00:00:00+00:00
+C128,Registrar justificativa,2022-02-13 00:00:00+00:00
+C128,Encaminhar à instrução,2022-02-14 00:00:00+00:00
+C128,Emitir parecer jurídico,2022-02-17 00:00:00+00:00
+C128,Emitir parecer técnico,2022-02-28 00:00:00+00:00
+C128,Aprovar aditivo,2022-03-03 00:00:00+00:00
+C128,Assinar TA fora da vigência,2022-03-08 00:00:00+00:00
+C128,Publicar extrato,2022-03-17 00:00:00+00:00
+C129,Registrar justificativa,2023-03-05 00:00:00+00:00
+C129,Encaminhar à instrução,2023-03-05 00:00:00+00:00
+C129,Emitir parecer jurídico,2023-03-24 00:00:00+00:00
+C129,Emitir parecer técnico,2023-03-27 00:00:00+00:00
+C129,Aprovar aditivo,2023-03-31 00:00:00+00:00
+C129,Assinar TA fora da vigência,2023-04-07 00:00:00+00:00
+C129,Publicar extrato,2023-04-11 00:00:00+00:00
+C130,Registrar justificativa,2023-06-12 00:00:00+00:00
+C130,Encaminhar à instrução,2023-06-13 00:00:00+00:00
+C130,Emitir parecer jurídico,2023-06-28 00:00:00+00:00
+C130,Emitir parecer técnico,2023-07-03 00:00:00+00:00
+C130,Devolver para ajuste,2023-07-05 00:00:00+00:00
+C130,Encaminhar à instrução,2023-07-06 00:00:00+00:00
+C130,Emitir parecer técnico,2023-07-09 00:00:00+00:00
+C130,Emitir parecer jurídico,2023-07-26 00:00:00+00:00
+C130,Aprovar aditivo,2023-07-29 00:00:00+00:00
+C130,Assinar TA fora da vigência,2023-08-04 00:00:00+00:00
+C130,Publicar extrato,2023-08-12 00:00:00+00:00
+C131,Registrar justificativa,2023-06-02 00:00:00+00:00
+C131,Encaminhar à instrução,2023-06-02 00:00:00+00:00
+C131,Emitir parecer técnico,2023-06-09 00:00:00+00:00
+C131,Emitir parecer jurídico,2023-06-28 00:00:00+00:00
+C131,Aprovar aditivo,2023-06-29 00:00:00+00:00
+C131,Assinar TA fora da vigência,2023-07-05 00:00:00+00:00
+C131,Publicar extrato,2023-07-13 00:00:00+00:00
+C132,Registrar justificativa,2022-10-13 00:00:00+00:00
+C132,Encaminhar à instrução,2022-10-13 00:00:00+00:00
+C132,Emitir parecer jurídico,2022-11-02 00:00:00+00:00
+C132,Emitir parecer técnico,2022-11-11 00:00:00+00:00
+C132,Aprovar aditivo,2022-11-14 00:00:00+00:00
+C132,Assinar TA fora da vigência,2022-11-15 00:00:00+00:00
+C132,Publicar extrato,2022-11-22 00:00:00+00:00
+C133,Registrar justificativa,2023-03-11 00:00:00+00:00
+C133,Encaminhar à instrução,2023-03-12 00:00:00+00:00
+C133,Emitir parecer jurídico,2023-03-21 00:00:00+00:00
+C133,Emitir parecer técnico,2023-03-31 00:00:00+00:00
+C133,Aprovar aditivo,2023-04-03 00:00:00+00:00
+C133,Assinar TA fora da vigência,2023-04-10 00:00:00+00:00
+C133,Publicar extrato,2023-04-18 00:00:00+00:00
+C134,Registrar justificativa,2023-01-02 00:00:00+00:00
+C134,Encaminhar à instrução,2023-01-02 00:00:00+00:00
+C134,Emitir parecer jurídico,2023-01-12 00:00:00+00:00
+C134,Emitir parecer técnico,2023-01-15 00:00:00+00:00
+C134,Devolver para ajuste,2023-01-17 00:00:00+00:00
+C134,Encaminhar à instrução,2023-01-17 00:00:00+00:00
+C134,Emitir parecer técnico,2023-01-24 00:00:00+00:00
+C134,Emitir parecer jurídico,2023-02-01 00:00:00+00:00
+C134,Aprovar aditivo,2023-02-06 00:00:00+00:00
+C134,Assinar TA fora da vigência,2023-02-12 00:00:00+00:00
+C134,Publicar extrato,2023-02-17 00:00:00+00:00
+C135,Registrar justificativa,2022-08-01 00:00:00+00:00
+C135,Encaminhar à instrução,2022-08-01 00:00:00+00:00
+C135,Emitir parecer técnico,2022-08-13 00:00:00+00:00
+C135,Emitir parecer jurídico,2022-08-27 00:00:00+00:00
+C135,Aprovar aditivo,2022-09-01 00:00:00+00:00
+C135,Assinar TA fora da vigência,2022-09-03 00:00:00+00:00
+C135,Publicar extrato,2022-09-09 00:00:00+00:00
+C136,Registrar justificativa,2023-03-07 00:00:00+00:00
+C136,Encaminhar à instrução,2023-03-07 00:00:00+00:00
+C136,Emitir parecer técnico,2023-03-14 00:00:00+00:00
+C136,Emitir parecer jurídico,2023-03-26 00:00:00+00:00
+C136,Aprovar aditivo,2023-03-30 00:00:00+00:00
+C136,Assinar TA fora da vigência,2023-04-02 00:00:00+00:00
+C136,Publicar extrato,2023-04-06 00:00:00+00:00
+C137,Registrar justificativa,2022-06-02 00:00:00+00:00
+C137,Encaminhar à instrução,2022-06-03 00:00:00+00:00
+C137,Emitir parecer jurídico,2022-06-12 00:00:00+00:00
+C137,Emitir parecer técnico,2022-06-20 00:00:00+00:00
+C137,Aprovar aditivo,2022-06-24 00:00:00+00:00
+C137,Assinar TA fora da vigência,2022-06-30 00:00:00+00:00
+C137,Publicar extrato,2022-07-08 00:00:00+00:00
+C138,Registrar justificativa,2022-11-04 00:00:00+00:00
+C138,Encaminhar à instrução,2022-11-04 00:00:00+00:00
+C138,Emitir parecer técnico,2022-11-12 00:00:00+00:00
+C138,Emitir parecer jurídico,2022-11-17 00:00:00+00:00
+C138,Aprovar aditivo,2022-11-22 00:00:00+00:00
+C138,Assinar TA na vigência,2022-11-23 00:00:00+00:00
+C138,Publicar extrato,2022-11-28 00:00:00+00:00
+C139,Registrar justificativa,2023-02-24 00:00:00+00:00
+C139,Encaminhar à instrução,2023-02-25 00:00:00+00:00
+C139,Emitir parecer técnico,2023-03-02 00:00:00+00:00
+C139,Emitir parecer jurídico,2023-03-16 00:00:00+00:00
+C139,Aprovar aditivo,2023-03-19 00:00:00+00:00
+C139,Assinar TA fora da vigência,2023-03-20 00:00:00+00:00
+C139,Publicar extrato,2023-03-22 00:00:00+00:00
+C140,Registrar justificativa,2022-08-25 00:00:00+00:00
+C140,Encaminhar à instrução,2022-08-25 00:00:00+00:00
+C140,Emitir parecer técnico,2022-08-31 00:00:00+00:00
+C140,Emitir parecer jurídico,2022-09-13 00:00:00+00:00
+C140,Aprovar aditivo,2022-09-15 00:00:00+00:00
+C140,Assinar TA fora da vigência,2022-09-22 00:00:00+00:00
+C140,Publicar extrato,2022-09-25 00:00:00+00:00
+C141,Registrar justificativa,2022-10-05 00:00:00+00:00
+C141,Encaminhar à instrução,2022-10-05 00:00:00+00:00
+C141,Emitir parecer técnico,2022-10-12 00:00:00+00:00
+C141,Emitir parecer jurídico,2022-10-25 00:00:00+00:00
+C141,Aprovar aditivo,2022-10-27 00:00:00+00:00
+C141,Assinar TA na vigência,2022-11-02 00:00:00+00:00
+C141,Publicar extrato,2022-11-11 00:00:00+00:00
+C142,Registrar justificativa,2022-08-01 00:00:00+00:00
+C142,Encaminhar à instrução,2022-08-01 00:00:00+00:00
+C142,Emitir parecer jurídico,2022-08-12 00:00:00+00:00
+C142,Emitir parecer técnico,2022-08-25 00:00:00+00:00
+C142,Aprovar aditivo,2022-08-28 00:00:00+00:00
+C142,Assinar TA na vigência,2022-08-30 00:00:00+00:00
+C142,Publicar extrato,2022-09-02 00:00:00+00:00
+C143,Registrar justificativa,2023-04-01 00:00:00+00:00
+C143,Encaminhar à instrução,2023-04-01 00:00:00+00:00
+C143,Emitir parecer técnico,2023-04-10 00:00:00+00:00
+C143,Emitir parecer jurídico,2023-04-25 00:00:00+00:00
+C143,Devolver para ajuste,2023-04-27 00:00:00+00:00
+C143,Encaminhar à instrução,2023-04-28 00:00:00+00:00
+C143,Emitir parecer jurídico,2023-05-10 00:00:00+00:00
+C143,Emitir parecer técnico,2023-05-18 00:00:00+00:00
+C143,Aprovar aditivo,2023-05-21 00:00:00+00:00
+C143,Assinar TA fora da vigência,2023-05-25 00:00:00+00:00
+C143,Publicar extrato,2023-05-28 00:00:00+00:00
+C144,Registrar justificativa,2021-11-12 00:00:00+00:00
+C144,Encaminhar à instrução,2021-11-13 00:00:00+00:00
+C144,Emitir parecer jurídico,2021-11-30 00:00:00+00:00
+C144,Emitir parecer técnico,2021-12-10 00:00:00+00:00
+C144,Aprovar aditivo,2021-12-14 00:00:00+00:00
+C144,Assinar TA na vigência,2021-12-22 00:00:00+00:00
+C144,Publicar extrato,2021-12-28 00:00:00+00:00
+C145,Registrar justificativa,2022-06-29 00:00:00+00:00
+C145,Encaminhar à instrução,2022-06-29 00:00:00+00:00
+C145,Emitir parecer técnico,2022-07-11 00:00:00+00:00
+C145,Emitir parecer jurídico,2022-07-15 00:00:00+00:00
+C145,Aprovar aditivo,2022-07-17 00:00:00+00:00
+C145,Assinar TA fora da vigência,2022-07-25 00:00:00+00:00
+C145,Publicar extrato,2022-08-01 00:00:00+00:00
+C146,Registrar justificativa,2022-02-24 00:00:00+00:00
+C146,Encaminhar à instrução,2022-02-24 00:00:00+00:00
+C146,Emitir parecer jurídico,2022-02-28 00:00:00+00:00
+C146,Emitir parecer técnico,2022-03-11 00:00:00+00:00
+C146,Devolver para ajuste,2022-03-15 00:00:00+00:00
+C146,Encaminhar à instrução,2022-03-15 00:00:00+00:00
+C146,Emitir parecer técnico,2022-03-21 00:00:00+00:00
+C146,Emitir parecer jurídico,2022-03-26 00:00:00+00:00
+C146,Devolver para ajuste,2022-03-28 00:00:00+00:00
+C146,Encaminhar à instrução,2022-03-28 00:00:00+00:00
+C146,Emitir parecer técnico,2022-04-07 00:00:00+00:00
+C146,Emitir parecer jurídico,2022-04-13 00:00:00+00:00
+C146,Aprovar aditivo,2022-04-17 00:00:00+00:00
+C146,Publicar extrato,2022-04-25 00:00:00+00:00
+C146,Assinar TA fora da vigência,2022-04-26 00:00:00+00:00
+C147,Registrar justificativa,2022-08-07 00:00:00+00:00
+C147,Encaminhar à instrução,2022-08-07 00:00:00+00:00
+C147,Emitir parecer jurídico,2022-08-21 00:00:00+00:00
+C147,Emitir parecer técnico,2022-09-05 00:00:00+00:00
+C147,Aprovar aditivo,2022-09-09 00:00:00+00:00
+C147,Assinar TA fora da vigência,2022-09-14 00:00:00+00:00
+C147,Publicar extrato,2022-09-24 00:00:00+00:00
+C148,Registrar justificativa,2023-05-16 00:00:00+00:00
+C148,Encaminhar à instrução,2023-05-16 00:00:00+00:00
+C148,Emitir parecer jurídico,2023-05-19 00:00:00+00:00
+C148,Emitir parecer técnico,2023-05-31 00:00:00+00:00
+C148,Aprovar aditivo,2023-06-01 00:00:00+00:00
+C148,Assinar TA fora da vigência,2023-06-08 00:00:00+00:00
+C148,Publicar extrato,2023-06-13 00:00:00+00:00
+C149,Registrar justificativa,2021-12-03 00:00:00+00:00
+C149,Encaminhar à instrução,2021-12-04 00:00:00+00:00
+C149,Emitir parecer técnico,2021-12-07 00:00:00+00:00
+C149,Emitir parecer jurídico,2021-12-10 00:00:00+00:00
+C149,Devolver para ajuste,2021-12-14 00:00:00+00:00
+C149,Encaminhar à instrução,2021-12-15 00:00:00+00:00
+C149,Emitir parecer técnico,2021-12-30 00:00:00+00:00
+C149,Emitir parecer jurídico,2022-01-07 00:00:00+00:00
+C149,Devolver para ajuste,2022-01-09 00:00:00+00:00
+C149,Encaminhar à instrução,2022-01-10 00:00:00+00:00
+C149,Emitir parecer técnico,2022-01-14 00:00:00+00:00
+C149,Emitir parecer jurídico,2022-02-03 00:00:00+00:00
+C149,Aprovar aditivo,2022-02-06 00:00:00+00:00
+C149,Assinar TA fora da vigência,2022-02-10 00:00:00+00:00
+C149,Publicar extrato,2022-02-19 00:00:00+00:00
+C150,Registrar justificativa,2022-10-06 00:00:00+00:00
+C150,Encaminhar à instrução,2022-10-06 00:00:00+00:00
+C150,Emitir parecer jurídico,2022-10-19 00:00:00+00:00
+C150,Emitir parecer técnico,2022-11-01 00:00:00+00:00
+C150,Devolver para ajuste,2022-11-04 00:00:00+00:00
+C150,Encaminhar à instrução,2022-11-04 00:00:00+00:00
+C150,Emitir parecer jurídico,2022-11-09 00:00:00+00:00
+C150,Emitir parecer técnico,2022-11-15 00:00:00+00:00
+C150,Aprovar aditivo,2022-11-19 00:00:00+00:00
+C150,Assinar TA na vigência,2022-11-23 00:00:00+00:00
+C150,Publicar extrato,2022-11-26 00:00:00+00:00
+C151,Registrar justificativa,2022-04-30 00:00:00+00:00
+C151,Encaminhar à instrução,2022-05-01 00:00:00+00:00
+C151,Emitir parecer jurídico,2022-05-09 00:00:00+00:00
+C151,Emitir parecer técnico,2022-05-20 00:00:00+00:00
+C151,Aprovar aditivo,2022-05-23 00:00:00+00:00
+C151,Assinar TA fora da vigência,2022-05-24 00:00:00+00:00
+C151,Publicar extrato,2022-05-28 00:00:00+00:00
+C152,Registrar justificativa,2022-04-14 00:00:00+00:00
+C152,Encaminhar à instrução,2022-04-15 00:00:00+00:00
+C152,Emitir parecer jurídico,2022-05-01 00:00:00+00:00
+C152,Emitir parecer técnico,2022-05-07 00:00:00+00:00
+C152,Aprovar aditivo,2022-05-12 00:00:00+00:00
+C152,Assinar TA fora da vigência,2022-05-17 00:00:00+00:00
+C152,Publicar extrato,2022-05-19 00:00:00+00:00
+C153,Registrar justificativa,2022-02-10 00:00:00+00:00
+C153,Encaminhar à instrução,2022-02-10 00:00:00+00:00
+C153,Emitir parecer jurídico,2022-02-22 00:00:00+00:00
+C153,Emitir parecer técnico,2022-03-05 00:00:00+00:00
+C153,Aprovar aditivo,2022-03-08 00:00:00+00:00
+C153,Assinar TA na vigência,2022-03-11 00:00:00+00:00
+C153,Publicar extrato,2022-03-20 00:00:00+00:00
+C154,Registrar justificativa,2023-03-10 00:00:00+00:00
+C154,Encaminhar à instrução,2023-03-11 00:00:00+00:00
+C154,Emitir parecer jurídico,2023-03-27 00:00:00+00:00
+C154,Emitir parecer técnico,2023-04-08 00:00:00+00:00
+C154,Assinar TA na vigência,2023-04-12 00:00:00+00:00
+C154,Publicar extrato,2023-04-20 00:00:00+00:00
+C155,Registrar justificativa,2021-10-27 00:00:00+00:00
+C155,Encaminhar à instrução,2021-10-28 00:00:00+00:00
+C155,Emitir parecer técnico,2021-11-03 00:00:00+00:00
+C155,Emitir parecer jurídico,2021-11-20 00:00:00+00:00
+C155,Aprovar aditivo,2021-11-25 00:00:00+00:00
+C155,Assinar TA na vigência,2021-11-28 00:00:00+00:00
+C155,Publicar extrato,2021-12-04 00:00:00+00:00
+C156,Registrar justificativa,2022-08-09 00:00:00+00:00
+C156,Encaminhar à instrução,2022-08-09 00:00:00+00:00
+C156,Emitir parecer técnico,2022-08-17 00:00:00+00:00
+C156,Aprovar aditivo,2022-08-21 00:00:00+00:00
+C156,Assinar TA fora da vigência,2022-08-28 00:00:00+00:00
+C156,Publicar extrato,2022-09-01 00:00:00+00:00
+C157,Registrar justificativa,2021-12-02 00:00:00+00:00
+C157,Encaminhar à instrução,2021-12-02 00:00:00+00:00
+C157,Emitir parecer jurídico,2021-12-21 00:00:00+00:00
+C157,Emitir parecer técnico,2021-12-29 00:00:00+00:00
+C157,Aprovar aditivo,2022-01-01 00:00:00+00:00
+C157,Assinar TA fora da vigência,2022-01-03 00:00:00+00:00
+C157,Publicar extrato,2022-01-10 00:00:00+00:00
+C158,Registrar justificativa,2022-04-29 00:00:00+00:00
+C158,Encaminhar à instrução,2022-04-29 00:00:00+00:00
+C158,Emitir parecer técnico,2022-05-11 00:00:00+00:00
+C158,Devolver para ajuste,2022-05-14 00:00:00+00:00
+C158,Encaminhar à instrução,2022-05-15 00:00:00+00:00
+C158,Emitir parecer técnico,2022-05-22 00:00:00+00:00
+C158,Emitir parecer jurídico,2022-05-25 00:00:00+00:00
+C158,Aprovar aditivo,2022-05-29 00:00:00+00:00
+C158,Assinar TA fora da vigência,2022-06-03 00:00:00+00:00
+C158,Publicar extrato,2022-06-12 00:00:00+00:00
+C159,Registrar justificativa,2023-04-10 00:00:00+00:00
+C159,Encaminhar à instrução,2023-04-10 00:00:00+00:00
+C159,Emitir parecer técnico,2023-04-24 00:00:00+00:00
+C159,Emitir parecer jurídico,2023-05-10 00:00:00+00:00
+C159,Aprovar aditivo,2023-05-12 00:00:00+00:00
+C159,Assinar TA fora da vigência,2023-05-13 00:00:00+00:00
+C159,Publicar extrato,2023-05-19 00:00:00+00:00
+C160,Registrar justificativa,2022-08-04 00:00:00+00:00
+C160,Encaminhar à instrução,2022-08-05 00:00:00+00:00
+C160,Emitir parecer jurídico,2022-08-08 00:00:00+00:00
+C160,Emitir parecer técnico,2022-08-17 00:00:00+00:00
+C160,Aprovar aditivo,2022-08-18 00:00:00+00:00
+C160,Assinar TA fora da vigência,2022-08-20 00:00:00+00:00
+C160,Publicar extrato,2022-08-22 00:00:00+00:00
+C161,Registrar justificativa,2022-02-10 00:00:00+00:00
+C161,Encaminhar à instrução,2022-02-10 00:00:00+00:00
+C161,Emitir parecer técnico,2022-02-18 00:00:00+00:00
+C161,Emitir parecer jurídico,2022-03-06 00:00:00+00:00
+C161,Aprovar aditivo,2022-03-08 00:00:00+00:00
+C161,Publicar extrato,2022-03-13 00:00:00+00:00
+C161,Assinar TA na vigência,2022-03-20 00:00:00+00:00
+C162,Registrar justificativa,2022-12-27 00:00:00+00:00
+C162,Encaminhar à instrução,2022-12-28 00:00:00+00:00
+C162,Emitir parecer jurídico,2023-01-04 00:00:00+00:00
+C162,Emitir parecer técnico,2023-01-13 00:00:00+00:00
+C162,Aprovar aditivo,2023-01-14 00:00:00+00:00
+C162,Assinar TA fora da vigência,2023-01-17 00:00:00+00:00
+C162,Publicar extrato,2023-01-23 00:00:00+00:00
+C163,Registrar justificativa,2021-11-16 00:00:00+00:00
+C163,Encaminhar à instrução,2021-11-16 00:00:00+00:00
+C163,Emitir parecer jurídico,2021-12-01 00:00:00+00:00
+C163,Emitir parecer técnico,2021-12-11 00:00:00+00:00
+C163,Aprovar aditivo,2021-12-12 00:00:00+00:00
+C163,Assinar TA fora da vigência,2021-12-14 00:00:00+00:00
+C163,Publicar extrato,2021-12-18 00:00:00+00:00
+C164,Registrar justificativa,2022-07-27 00:00:00+00:00
+C164,Encaminhar à instrução,2022-07-28 00:00:00+00:00
+C164,Emitir parecer técnico,2022-08-07 00:00:00+00:00
+C164,Emitir parecer jurídico,2022-08-22 00:00:00+00:00
+C164,Devolver para ajuste,2022-08-26 00:00:00+00:00
+C164,Encaminhar à instrução,2022-08-26 00:00:00+00:00
+C164,Emitir parecer jurídico,2022-09-14 00:00:00+00:00
+C164,Emitir parecer técnico,2022-09-23 00:00:00+00:00
+C164,Aprovar aditivo,2022-09-28 00:00:00+00:00
+C164,Assinar TA na vigência,2022-09-30 00:00:00+00:00
+C164,Publicar extrato,2022-10-02 00:00:00+00:00
+C165,Registrar justificativa,2023-01-12 00:00:00+00:00
+C165,Encaminhar à instrução,2023-01-13 00:00:00+00:00
+C165,Emitir parecer jurídico,2023-01-29 00:00:00+00:00
+C165,Emitir parecer técnico,2023-02-09 00:00:00+00:00
+C165,Aprovar aditivo,2023-02-14 00:00:00+00:00
+C165,Assinar TA fora da vigência,2023-02-16 00:00:00+00:00
+C165,Publicar extrato,2023-02-25 00:00:00+00:00
+C166,Registrar justificativa,2022-04-25 00:00:00+00:00
+C166,Encaminhar à instrução,2022-04-25 00:00:00+00:00
+C166,Emitir parecer técnico,2022-05-07 00:00:00+00:00
+C166,Emitir parecer jurídico,2022-05-11 00:00:00+00:00
+C166,Devolver para ajuste,2022-05-14 00:00:00+00:00
+C166,Encaminhar à instrução,2022-05-14 00:00:00+00:00
+C166,Emitir parecer técnico,2022-05-22 00:00:00+00:00
+C166,Emitir parecer jurídico,2022-05-27 00:00:00+00:00
+C166,Aprovar aditivo,2022-05-31 00:00:00+00:00
+C166,Assinar TA fora da vigência,2022-06-04 00:00:00+00:00
+C166,Publicar extrato,2022-06-14 00:00:00+00:00
+C167,Registrar justificativa,2023-03-19 00:00:00+00:00
+C167,Encaminhar à instrução,2023-03-19 00:00:00+00:00
+C167,Emitir parecer técnico,2023-03-27 00:00:00+00:00
+C167,Aprovar aditivo,2023-04-01 00:00:00+00:00
+C167,Assinar TA fora da vigência,2023-04-02 00:00:00+00:00
+C167,Publicar extrato,2023-04-09 00:00:00+00:00
+C168,Registrar justificativa,2022-06-06 00:00:00+00:00
+C168,Encaminhar à instrução,2022-06-06 00:00:00+00:00
+C168,Emitir parecer técnico,2022-06-14 00:00:00+00:00
+C168,Aprovar aditivo,2022-06-16 00:00:00+00:00
+C168,Assinar TA fora da vigência,2022-06-22 00:00:00+00:00
+C168,Publicar extrato,2022-06-24 00:00:00+00:00
+C169,Registrar justificativa,2022-04-25 00:00:00+00:00
+C169,Encaminhar à instrução,2022-04-25 00:00:00+00:00
+C169,Emitir parecer técnico,2022-05-10 00:00:00+00:00
+C169,Emitir parecer jurídico,2022-05-15 00:00:00+00:00
+C169,Aprovar aditivo,2022-05-18 00:00:00+00:00
+C169,Assinar TA fora da vigência,2022-05-20 00:00:00+00:00
+C169,Publicar extrato,2022-05-30 00:00:00+00:00
+C170,Registrar justificativa,2022-10-29 00:00:00+00:00
+C170,Encaminhar à instrução,2022-10-30 00:00:00+00:00
+C170,Emitir parecer técnico,2022-11-10 00:00:00+00:00
+C170,Emitir parecer jurídico,2022-11-13 00:00:00+00:00
+C170,Devolver para ajuste,2022-11-16 00:00:00+00:00
+C170,Encaminhar à instrução,2022-11-16 00:00:00+00:00
+C170,Emitir parecer jurídico,2022-11-25 00:00:00+00:00
+C170,Emitir parecer técnico,2022-11-28 00:00:00+00:00
+C170,Aprovar aditivo,2022-11-29 00:00:00+00:00
+C170,Assinar TA fora da vigência,2022-12-02 00:00:00+00:00
+C170,Publicar extrato,2022-12-12 00:00:00+00:00
+C171,Registrar justificativa,2023-01-23 00:00:00+00:00
+C171,Encaminhar à instrução,2023-01-24 00:00:00+00:00
+C171,Emitir parecer jurídico,2023-02-08 00:00:00+00:00
+C171,Emitir parecer técnico,2023-02-22 00:00:00+00:00
+C171,Aprovar aditivo,2023-02-26 00:00:00+00:00
+C171,Assinar TA fora da vigência,2023-02-27 00:00:00+00:00
+C171,Publicar extrato,2023-03-09 00:00:00+00:00
+C172,Registrar justificativa,2023-04-17 00:00:00+00:00
+C172,Encaminhar à instrução,2023-04-18 00:00:00+00:00
+C172,Emitir parecer técnico,2023-04-22 00:00:00+00:00
+C172,Emitir parecer jurídico,2023-05-12 00:00:00+00:00
+C172,Aprovar aditivo,2023-05-17 00:00:00+00:00
+C172,Assinar TA fora da vigência,2023-05-20 00:00:00+00:00
+C172,Publicar extrato,2023-05-22 00:00:00+00:00
+C173,Registrar justificativa,2023-04-15 00:00:00+00:00
+C173,Encaminhar à instrução,2023-04-16 00:00:00+00:00
+C173,Emitir parecer técnico,2023-05-01 00:00:00+00:00
+C173,Emitir parecer jurídico,2023-05-18 00:00:00+00:00
+C173,Devolver para ajuste,2023-05-20 00:00:00+00:00
+C173,Encaminhar à instrução,2023-05-20 00:00:00+00:00
+C173,Emitir parecer jurídico,2023-05-23 00:00:00+00:00
+C173,Emitir parecer técnico,2023-05-27 00:00:00+00:00
+C173,Aprovar aditivo,2023-05-31 00:00:00+00:00
+C173,Assinar TA fora da vigência,2023-06-05 00:00:00+00:00
+C173,Publicar extrato,2023-06-07 00:00:00+00:00
+C174,Registrar justificativa,2021-12-24 00:00:00+00:00
+C174,Encaminhar à instrução,2021-12-24 00:00:00+00:00
+C174,Emitir parecer técnico,2022-01-02 00:00:00+00:00
+C174,Emitir parecer jurídico,2022-01-22 00:00:00+00:00
+C174,Aprovar aditivo,2022-01-26 00:00:00+00:00
+C174,Assinar TA fora da vigência,2022-01-31 00:00:00+00:00
+C174,Publicar extrato,2022-02-06 00:00:00+00:00
+C175,Registrar justificativa,2022-07-03 00:00:00+00:00
+C175,Encaminhar à instrução,2022-07-03 00:00:00+00:00
+C175,Emitir parecer técnico,2022-07-14 00:00:00+00:00
+C175,Emitir parecer jurídico,2022-07-23 00:00:00+00:00
+C175,Aprovar aditivo,2022-07-26 00:00:00+00:00
+C175,Assinar TA fora da vigência,2022-07-29 00:00:00+00:00
+C175,Publicar extrato,2022-08-03 00:00:00+00:00
+C176,Registrar justificativa,2022-04-16 00:00:00+00:00
+C176,Encaminhar à instrução,2022-04-16 00:00:00+00:00
+C176,Emitir parecer técnico,2022-04-26 00:00:00+00:00
+C176,Emitir parecer jurídico,2022-05-16 00:00:00+00:00
+C176,Aprovar aditivo,2022-05-21 00:00:00+00:00
+C176,Assinar TA fora da vigência,2022-05-29 00:00:00+00:00
+C176,Publicar extrato,2022-06-08 00:00:00+00:00
+C177,Registrar justificativa,2023-04-23 00:00:00+00:00
+C177,Encaminhar à instrução,2023-04-24 00:00:00+00:00
+C177,Emitir parecer técnico,2023-04-27 00:00:00+00:00
+C177,Emitir parecer jurídico,2023-05-15 00:00:00+00:00
+C177,Devolver para ajuste,2023-05-18 00:00:00+00:00
+C177,Encaminhar à instrução,2023-05-18 00:00:00+00:00
+C177,Emitir parecer técnico,2023-05-31 00:00:00+00:00
+C177,Emitir parecer jurídico,2023-06-20 00:00:00+00:00
+C177,Aprovar aditivo,2023-06-21 00:00:00+00:00
+C177,Assinar TA fora da vigência,2023-06-29 00:00:00+00:00
+C177,Publicar extrato,2023-07-02 00:00:00+00:00
+C178,Registrar justificativa,2023-03-25 00:00:00+00:00
+C178,Encaminhar à instrução,2023-03-25 00:00:00+00:00
+C178,Emitir parecer jurídico,2023-04-03 00:00:00+00:00
+C178,Emitir parecer técnico,2023-04-12 00:00:00+00:00
+C178,Aprovar aditivo,2023-04-15 00:00:00+00:00
+C178,Assinar TA na vigência,2023-04-22 00:00:00+00:00
+C178,Publicar extrato,2023-04-29 00:00:00+00:00
+C179,Registrar justificativa,2021-11-25 00:00:00+00:00
+C179,Encaminhar à instrução,2021-11-25 00:00:00+00:00
+C179,Emitir parecer técnico,2021-12-08 00:00:00+00:00
+C179,Emitir parecer jurídico,2021-12-14 00:00:00+00:00
+C179,Aprovar aditivo,2021-12-15 00:00:00+00:00
+C179,Assinar TA fora da vigência,2021-12-22 00:00:00+00:00
+C179,Publicar extrato,2021-12-25 00:00:00+00:00
+C180,Registrar justificativa,2023-03-27 00:00:00+00:00
+C180,Encaminhar à instrução,2023-03-28 00:00:00+00:00
+C180,Emitir parecer jurídico,2023-04-05 00:00:00+00:00
+C180,Emitir parecer técnico,2023-04-14 00:00:00+00:00
+C180,Aprovar aditivo,2023-04-18 00:00:00+00:00
+C180,Assinar TA fora da vigência,2023-04-20 00:00:00+00:00
+C180,Publicar extrato,2023-04-28 00:00:00+00:00
+C181,Registrar justificativa,2022-12-02 00:00:00+00:00
+C181,Encaminhar à instrução,2022-12-03 00:00:00+00:00
+C181,Emitir parecer técnico,2022-12-14 00:00:00+00:00
+C181,Emitir parecer jurídico,2022-12-28 00:00:00+00:00
+C181,Aprovar aditivo,2023-01-01 00:00:00+00:00
+C181,Assinar TA fora da vigência,2023-01-09 00:00:00+00:00
+C181,Publicar extrato,2023-01-14 00:00:00+00:00
+C182,Registrar justificativa,2022-09-27 00:00:00+00:00
+C182,Encaminhar à instrução,2022-09-28 00:00:00+00:00
+C182,Emitir parecer técnico,2022-10-13 00:00:00+00:00
+C182,Emitir parecer jurídico,2022-10-25 00:00:00+00:00
+C182,Devolver para ajuste,2022-10-28 00:00:00+00:00
+C182,Encaminhar à instrução,2022-10-28 00:00:00+00:00
+C182,Emitir parecer jurídico,2022-11-13 00:00:00+00:00
+C182,Emitir parecer técnico,2022-11-26 00:00:00+00:00
+C182,Aprovar aditivo,2022-12-01 00:00:00+00:00
+C182,Assinar TA fora da vigência,2022-12-08 00:00:00+00:00
+C182,Publicar extrato,2022-12-16 00:00:00+00:00
+C183,Registrar justificativa,2022-01-22 00:00:00+00:00
+C183,Encaminhar à instrução,2022-01-23 00:00:00+00:00
+C183,Emitir parecer técnico,2022-02-05 00:00:00+00:00
+C183,Emitir parecer jurídico,2022-02-15 00:00:00+00:00
+C183,Aprovar aditivo,2022-02-19 00:00:00+00:00
+C183,Assinar TA na vigência,2022-02-21 00:00:00+00:00
+C183,Publicar extrato,2022-03-02 00:00:00+00:00
+C184,Registrar justificativa,2023-05-30 00:00:00+00:00
+C184,Encaminhar à instrução,2023-05-30 00:00:00+00:00
+C184,Emitir parecer jurídico,2023-06-08 00:00:00+00:00
+C184,Emitir parecer técnico,2023-06-15 00:00:00+00:00
+C184,Devolver para ajuste,2023-06-18 00:00:00+00:00
+C184,Encaminhar à instrução,2023-06-18 00:00:00+00:00
+C184,Emitir parecer técnico,2023-06-23 00:00:00+00:00
+C184,Emitir parecer jurídico,2023-07-04 00:00:00+00:00
+C184,Aprovar aditivo,2023-07-09 00:00:00+00:00
+C184,Assinar TA fora da vigência,2023-07-17 00:00:00+00:00
+C184,Publicar extrato,2023-07-19 00:00:00+00:00
+C185,Registrar justificativa,2022-02-12 00:00:00+00:00
+C185,Encaminhar à instrução,2022-02-13 00:00:00+00:00
+C185,Emitir parecer jurídico,2022-03-03 00:00:00+00:00
+C185,Emitir parecer técnico,2022-03-14 00:00:00+00:00
+C185,Aprovar aditivo,2022-03-15 00:00:00+00:00
+C185,Assinar TA na vigência,2022-03-16 00:00:00+00:00
+C185,Publicar extrato,2022-03-21 00:00:00+00:00
+C186,Registrar justificativa,2022-03-18 00:00:00+00:00
+C186,Encaminhar à instrução,2022-03-19 00:00:00+00:00
+C186,Emitir parecer técnico,2022-03-30 00:00:00+00:00
+C186,Emitir parecer jurídico,2022-04-05 00:00:00+00:00
+C186,Devolver para ajuste,2022-04-06 00:00:00+00:00
+C186,Encaminhar à instrução,2022-04-06 00:00:00+00:00
+C186,Emitir parecer jurídico,2022-04-19 00:00:00+00:00
+C186,Emitir parecer técnico,2022-04-25 00:00:00+00:00
+C186,Aprovar aditivo,2022-04-30 00:00:00+00:00
+C186,Assinar TA fora da vigência,2022-05-08 00:00:00+00:00
+C186,Publicar extrato,2022-05-14 00:00:00+00:00
+C187,Registrar justificativa,2022-01-30 00:00:00+00:00
+C187,Encaminhar à instrução,2022-01-31 00:00:00+00:00
+C187,Emitir parecer jurídico,2022-02-17 00:00:00+00:00
+C187,Emitir parecer técnico,2022-02-28 00:00:00+00:00
+C187,Devolver para ajuste,2022-03-04 00:00:00+00:00
+C187,Encaminhar à instrução,2022-03-05 00:00:00+00:00
+C187,Emitir parecer técnico,2022-03-10 00:00:00+00:00
+C187,Emitir parecer jurídico,2022-03-27 00:00:00+00:00
+C187,Aprovar aditivo,2022-04-01 00:00:00+00:00
+C187,Assinar TA fora da vigência,2022-04-07 00:00:00+00:00
+C187,Publicar extrato,2022-04-14 00:00:00+00:00
+C188,Registrar justificativa,2022-04-08 00:00:00+00:00
+C188,Encaminhar à instrução,2022-04-08 00:00:00+00:00
+C188,Emitir parecer jurídico,2022-04-27 00:00:00+00:00
+C188,Emitir parecer técnico,2022-05-10 00:00:00+00:00
+C188,Devolver para ajuste,2022-05-11 00:00:00+00:00
+C188,Encaminhar à instrução,2022-05-12 00:00:00+00:00
+C188,Emitir parecer técnico,2022-05-24 00:00:00+00:00
+C188,Emitir parecer jurídico,2022-05-30 00:00:00+00:00
+C188,Aprovar aditivo,2022-06-04 00:00:00+00:00
+C188,Assinar TA fora da vigência,2022-06-09 00:00:00+00:00
+C188,Publicar extrato,2022-06-16 00:00:00+00:00
+C189,Registrar justificativa,2023-01-03 00:00:00+00:00
+C189,Encaminhar à instrução,2023-01-03 00:00:00+00:00
+C189,Emitir parecer jurídico,2023-01-15 00:00:00+00:00
+C189,Emitir parecer técnico,2023-01-20 00:00:00+00:00
+C189,Aprovar aditivo,2023-01-23 00:00:00+00:00
+C189,Assinar TA fora da vigência,2023-01-26 00:00:00+00:00
+C189,Publicar extrato,2023-02-02 00:00:00+00:00
+C190,Registrar justificativa,2023-03-17 00:00:00+00:00
+C190,Encaminhar à instrução,2023-03-18 00:00:00+00:00
+C190,Emitir parecer técnico,2023-03-31 00:00:00+00:00
+C190,Emitir parecer jurídico,2023-04-04 00:00:00+00:00
+C190,Aprovar aditivo,2023-04-06 00:00:00+00:00
+C190,Assinar TA fora da vigência,2023-04-12 00:00:00+00:00
+C190,Publicar extrato,2023-04-19 00:00:00+00:00
+C191,Registrar justificativa,2021-11-30 00:00:00+00:00
+C191,Encaminhar à instrução,2021-11-30 00:00:00+00:00
+C191,Emitir parecer jurídico,2021-12-18 00:00:00+00:00
+C191,Emitir parecer técnico,2021-12-22 00:00:00+00:00
+C191,Devolver para ajuste,2021-12-25 00:00:00+00:00
+C191,Encaminhar à instrução,2021-12-25 00:00:00+00:00
+C191,Emitir parecer técnico,2022-01-09 00:00:00+00:00
+C191,Emitir parecer jurídico,2022-01-16 00:00:00+00:00
+C191,Devolver para ajuste,2022-01-18 00:00:00+00:00
+C191,Encaminhar à instrução,2022-01-19 00:00:00+00:00
+C191,Emitir parecer jurídico,2022-01-25 00:00:00+00:00
+C191,Emitir parecer técnico,2022-02-01 00:00:00+00:00
+C191,Aprovar aditivo,2022-02-06 00:00:00+00:00
+C191,Assinar TA fora da vigência,2022-02-11 00:00:00+00:00
+C191,Publicar extrato,2022-02-15 00:00:00+00:00
+C192,Registrar justificativa,2023-03-25 00:00:00+00:00
+C192,Encaminhar à instrução,2023-03-25 00:00:00+00:00
+C192,Emitir parecer jurídico,2023-04-07 00:00:00+00:00
+C192,Emitir parecer técnico,2023-04-14 00:00:00+00:00
+C192,Aprovar aditivo,2023-04-19 00:00:00+00:00
+C192,Assinar TA fora da vigência,2023-04-27 00:00:00+00:00
+C192,Publicar extrato,2023-05-03 00:00:00+00:00
+C193,Registrar justificativa,2022-10-18 00:00:00+00:00
+C193,Encaminhar à instrução,2022-10-19 00:00:00+00:00
+C193,Emitir parecer jurídico,2022-11-04 00:00:00+00:00
+C193,Emitir parecer técnico,2022-11-18 00:00:00+00:00
+C193,Aprovar aditivo,2022-11-20 00:00:00+00:00
+C193,Assinar TA fora da vigência,2022-11-27 00:00:00+00:00
+C193,Publicar extrato,2022-11-30 00:00:00+00:00
+C194,Registrar justificativa,2021-11-22 00:00:00+00:00
+C194,Encaminhar à instrução,2021-11-23 00:00:00+00:00
+C194,Emitir parecer técnico,2021-12-03 00:00:00+00:00
+C194,Emitir parecer jurídico,2021-12-08 00:00:00+00:00
+C194,Devolver para ajuste,2021-12-12 00:00:00+00:00
+C194,Encaminhar à instrução,2021-12-13 00:00:00+00:00
+C194,Emitir parecer jurídico,2021-12-29 00:00:00+00:00
+C194,Emitir parecer técnico,2022-01-07 00:00:00+00:00
+C194,Devolver para ajuste,2022-01-10 00:00:00+00:00
+C194,Encaminhar à instrução,2022-01-10 00:00:00+00:00
+C194,Emitir parecer jurídico,2022-01-22 00:00:00+00:00
+C194,Emitir parecer técnico,2022-01-29 00:00:00+00:00
+C194,Aprovar aditivo,2022-02-01 00:00:00+00:00
+C194,Publicar extrato,2022-02-08 00:00:00+00:00
+C194,Assinar TA fora da vigência,2022-02-15 00:00:00+00:00
+C195,Registrar justificativa,2022-07-16 00:00:00+00:00
+C195,Encaminhar à instrução,2022-07-16 00:00:00+00:00
+C195,Emitir parecer técnico,2022-07-28 00:00:00+00:00
+C195,Emitir parecer jurídico,2022-08-03 00:00:00+00:00
+C195,Aprovar aditivo,2022-08-04 00:00:00+00:00
+C195,Assinar TA fora da vigência,2022-08-11 00:00:00+00:00
+C195,Publicar extrato,2022-08-13 00:00:00+00:00
+C196,Registrar justificativa,2022-10-30 00:00:00+00:00
+C196,Encaminhar à instrução,2022-10-31 00:00:00+00:00
+C196,Emitir parecer jurídico,2022-11-15 00:00:00+00:00
+C196,Emitir parecer técnico,2022-11-18 00:00:00+00:00
+C196,Aprovar aditivo,2022-11-23 00:00:00+00:00
+C196,Assinar TA fora da vigência,2022-11-28 00:00:00+00:00
+C196,Publicar extrato,2022-12-02 00:00:00+00:00
+C197,Registrar justificativa,2022-07-26 00:00:00+00:00
+C197,Encaminhar à instrução,2022-07-27 00:00:00+00:00
+C197,Emitir parecer jurídico,2022-08-01 00:00:00+00:00
+C197,Emitir parecer técnico,2022-08-08 00:00:00+00:00
+C197,Aprovar aditivo,2022-08-11 00:00:00+00:00
+C197,Assinar TA fora da vigência,2022-08-16 00:00:00+00:00
+C197,Publicar extrato,2022-08-24 00:00:00+00:00
+C198,Registrar justificativa,2022-03-20 00:00:00+00:00
+C198,Encaminhar à instrução,2022-03-20 00:00:00+00:00
+C198,Emitir parecer jurídico,2022-04-07 00:00:00+00:00
+C198,Emitir parecer técnico,2022-04-19 00:00:00+00:00
+C198,Devolver para ajuste,2022-04-21 00:00:00+00:00
+C198,Encaminhar à instrução,2022-04-22 00:00:00+00:00
+C198,Emitir parecer jurídico,2022-04-28 00:00:00+00:00
+C198,Emitir parecer técnico,2022-05-09 00:00:00+00:00
+C198,Aprovar aditivo,2022-05-11 00:00:00+00:00
+C198,Assinar TA fora da vigência,2022-05-12 00:00:00+00:00
+C198,Publicar extrato,2022-05-22 00:00:00+00:00
+C199,Registrar justificativa,2022-06-30 00:00:00+00:00
+C199,Encaminhar à instrução,2022-07-01 00:00:00+00:00
+C199,Emitir parecer jurídico,2022-07-09 00:00:00+00:00
+C199,Emitir parecer técnico,2022-07-19 00:00:00+00:00
+C199,Devolver para ajuste,2022-07-23 00:00:00+00:00
+C199,Encaminhar à instrução,2022-07-23 00:00:00+00:00
+C199,Emitir parecer jurídico,2022-08-06 00:00:00+00:00
+C199,Emitir parecer técnico,2022-08-10 00:00:00+00:00
+C199,Devolver para ajuste,2022-08-14 00:00:00+00:00
+C199,Encaminhar à instrução,2022-08-15 00:00:00+00:00
+C199,Emitir parecer técnico,2022-08-20 00:00:00+00:00
+C199,Emitir parecer jurídico,2022-08-27 00:00:00+00:00
+C199,Aprovar aditivo,2022-08-28 00:00:00+00:00
+C199,Assinar TA fora da vigência,2022-09-03 00:00:00+00:00
+C199,Publicar extrato,2022-09-05 00:00:00+00:00
+C200,Registrar justificativa,2023-02-05 00:00:00+00:00
+C200,Encaminhar à instrução,2023-02-06 00:00:00+00:00
+C200,Emitir parecer jurídico,2023-02-23 00:00:00+00:00
+C200,Emitir parecer técnico,2023-03-10 00:00:00+00:00
+C200,Aprovar aditivo,2023-03-15 00:00:00+00:00
+C200,Assinar TA fora da vigência,2023-03-22 00:00:00+00:00
+C200,Publicar extrato,2023-04-01 00:00:00+00:00
+C201,Registrar justificativa,2023-03-28 00:00:00+00:00
+C201,Encaminhar à instrução,2023-03-29 00:00:00+00:00
+C201,Emitir parecer jurídico,2023-04-12 00:00:00+00:00
+C201,Emitir parecer técnico,2023-04-21 00:00:00+00:00
+C201,Aprovar aditivo,2023-04-24 00:00:00+00:00
+C201,Publicar extrato,2023-04-28 00:00:00+00:00
+C201,Assinar TA fora da vigência,2023-04-29 00:00:00+00:00
+C202,Registrar justificativa,2023-04-02 00:00:00+00:00
+C202,Encaminhar à instrução,2023-04-02 00:00:00+00:00
+C202,Emitir parecer jurídico,2023-04-06 00:00:00+00:00
+C202,Emitir parecer técnico,2023-04-13 00:00:00+00:00
+C202,Aprovar aditivo,2023-04-18 00:00:00+00:00
+C202,Assinar TA fora da vigência,2023-04-21 00:00:00+00:00
+C202,Publicar extrato,2023-04-29 00:00:00+00:00
+C203,Registrar justificativa,2023-05-29 00:00:00+00:00
+C203,Encaminhar à instrução,2023-05-29 00:00:00+00:00
+C203,Emitir parecer jurídico,2023-06-04 00:00:00+00:00
+C203,Emitir parecer técnico,2023-06-14 00:00:00+00:00
+C203,Aprovar aditivo,2023-06-15 00:00:00+00:00
+C203,Assinar TA fora da vigência,2023-06-22 00:00:00+00:00
+C203,Publicar extrato,2023-06-24 00:00:00+00:00
+C204,Registrar justificativa,2022-08-04 00:00:00+00:00
+C204,Encaminhar à instrução,2022-08-05 00:00:00+00:00
+C204,Emitir parecer técnico,2022-08-13 00:00:00+00:00
+C204,Emitir parecer jurídico,2022-08-23 00:00:00+00:00
+C204,Devolver para ajuste,2022-08-26 00:00:00+00:00
+C204,Encaminhar à instrução,2022-08-26 00:00:00+00:00
+C204,Emitir parecer técnico,2022-09-04 00:00:00+00:00
+C204,Emitir parecer jurídico,2022-09-13 00:00:00+00:00
+C204,Aprovar aditivo,2022-09-16 00:00:00+00:00
+C204,Assinar TA na vigência,2022-09-24 00:00:00+00:00
+C204,Publicar extrato,2022-10-04 00:00:00+00:00
+C205,Registrar justificativa,2023-02-02 00:00:00+00:00
+C205,Encaminhar à instrução,2023-02-03 00:00:00+00:00
+C205,Emitir parecer técnico,2023-02-15 00:00:00+00:00
+C205,Emitir parecer jurídico,2023-02-24 00:00:00+00:00
+C205,Aprovar aditivo,2023-02-25 00:00:00+00:00
+C205,Assinar TA fora da vigência,2023-03-02 00:00:00+00:00
+C205,Publicar extrato,2023-03-04 00:00:00+00:00
+C206,Registrar justificativa,2022-08-24 00:00:00+00:00
+C206,Encaminhar à instrução,2022-08-25 00:00:00+00:00
+C206,Emitir parecer técnico,2022-09-06 00:00:00+00:00
+C206,Emitir parecer jurídico,2022-09-19 00:00:00+00:00
+C206,Aprovar aditivo,2022-09-23 00:00:00+00:00
+C206,Assinar TA fora da vigência,2022-09-30 00:00:00+00:00
+C206,Publicar extrato,2022-10-07 00:00:00+00:00
+C207,Registrar justificativa,2021-11-08 00:00:00+00:00
+C207,Encaminhar à instrução,2021-11-08 00:00:00+00:00
+C207,Emitir parecer técnico,2021-11-21 00:00:00+00:00
+C207,Emitir parecer jurídico,2021-12-02 00:00:00+00:00
+C207,Aprovar aditivo,2021-12-03 00:00:00+00:00
+C207,Assinar TA na vigência,2021-12-10 00:00:00+00:00
+C207,Publicar extrato,2021-12-13 00:00:00+00:00
+C208,Registrar justificativa,2022-05-17 00:00:00+00:00
+C208,Encaminhar à instrução,2022-05-18 00:00:00+00:00
+C208,Emitir parecer jurídico,2022-06-03 00:00:00+00:00
+C208,Emitir parecer técnico,2022-06-08 00:00:00+00:00
+C208,Devolver para ajuste,2022-06-11 00:00:00+00:00
+C208,Encaminhar à instrução,2022-06-12 00:00:00+00:00
+C208,Emitir parecer técnico,2022-06-24 00:00:00+00:00
+C208,Emitir parecer jurídico,2022-07-03 00:00:00+00:00
+C208,Devolver para ajuste,2022-07-05 00:00:00+00:00
+C208,Encaminhar à instrução,2022-07-06 00:00:00+00:00
+C208,Emitir parecer jurídico,2022-07-10 00:00:00+00:00
+C208,Emitir parecer técnico,2022-07-13 00:00:00+00:00
+C208,Aprovar aditivo,2022-07-14 00:00:00+00:00
+C208,Assinar TA fora da vigência,2022-07-19 00:00:00+00:00
+C208,Publicar extrato,2022-07-23 00:00:00+00:00
+C209,Registrar justificativa,2022-03-13 00:00:00+00:00
+C209,Encaminhar à instrução,2022-03-14 00:00:00+00:00
+C209,Emitir parecer técnico,2022-03-21 00:00:00+00:00
+C209,Emitir parecer jurídico,2022-04-08 00:00:00+00:00
+C209,Aprovar aditivo,2022-04-10 00:00:00+00:00
+C209,Assinar TA na vigência,2022-04-13 00:00:00+00:00
+C209,Publicar extrato,2022-04-22 00:00:00+00:00
+C210,Registrar justificativa,2022-09-21 00:00:00+00:00
+C210,Encaminhar à instrução,2022-09-22 00:00:00+00:00
+C210,Emitir parecer técnico,2022-09-26 00:00:00+00:00
+C210,Emitir parecer jurídico,2022-10-14 00:00:00+00:00
+C210,Aprovar aditivo,2022-10-16 00:00:00+00:00
+C210,Assinar TA fora da vigência,2022-10-21 00:00:00+00:00
+C210,Publicar extrato,2022-10-24 00:00:00+00:00
+C211,Registrar justificativa,2022-09-24 00:00:00+00:00
+C211,Encaminhar à instrução,2022-09-25 00:00:00+00:00
+C211,Emitir parecer jurídico,2022-10-13 00:00:00+00:00
+C211,Emitir parecer técnico,2022-10-19 00:00:00+00:00
+C211,Aprovar aditivo,2022-10-22 00:00:00+00:00
+C211,Assinar TA fora da vigência,2022-10-23 00:00:00+00:00
+C211,Publicar extrato,2022-10-29 00:00:00+00:00
+C212,Registrar justificativa,2022-10-24 00:00:00+00:00
+C212,Encaminhar à instrução,2022-10-24 00:00:00+00:00
+C212,Emitir parecer jurídico,2022-10-31 00:00:00+00:00
+C212,Emitir parecer técnico,2022-11-11 00:00:00+00:00
+C212,Aprovar aditivo,2022-11-15 00:00:00+00:00
+C212,Assinar TA fora da vigência,2022-11-21 00:00:00+00:00
+C212,Publicar extrato,2022-11-27 00:00:00+00:00
+C213,Registrar justificativa,2021-12-03 00:00:00+00:00
+C213,Encaminhar à instrução,2021-12-03 00:00:00+00:00
+C213,Emitir parecer jurídico,2021-12-06 00:00:00+00:00
+C213,Emitir parecer técnico,2021-12-16 00:00:00+00:00
+C213,Devolver para ajuste,2021-12-19 00:00:00+00:00
+C213,Encaminhar à instrução,2021-12-20 00:00:00+00:00
+C213,Emitir parecer jurídico,2021-12-27 00:00:00+00:00
+C213,Emitir parecer técnico,2022-01-01 00:00:00+00:00
+C213,Aprovar aditivo,2022-01-06 00:00:00+00:00
+C213,Assinar TA fora da vigência,2022-01-07 00:00:00+00:00
+C213,Publicar extrato,2022-01-15 00:00:00+00:00
+C214,Registrar justificativa,2023-05-01 00:00:00+00:00
+C214,Encaminhar à instrução,2023-05-02 00:00:00+00:00
+C214,Emitir parecer jurídico,2023-05-17 00:00:00+00:00
+C214,Emitir parecer técnico,2023-05-30 00:00:00+00:00
+C214,Devolver para ajuste,2023-06-02 00:00:00+00:00
+C214,Encaminhar à instrução,2023-06-03 00:00:00+00:00
+C214,Emitir parecer técnico,2023-06-13 00:00:00+00:00
+C214,Emitir parecer jurídico,2023-06-30 00:00:00+00:00
+C214,Aprovar aditivo,2023-07-03 00:00:00+00:00
+C214,Assinar TA na vigência,2023-07-08 00:00:00+00:00
+C214,Publicar extrato,2023-07-13 00:00:00+00:00
+C215,Registrar justificativa,2022-02-24 00:00:00+00:00
+C215,Encaminhar à instrução,2022-02-25 00:00:00+00:00
+C215,Emitir parecer técnico,2022-03-07 00:00:00+00:00
+C215,Emitir parecer jurídico,2022-03-26 00:00:00+00:00
+C215,Devolver para ajuste,2022-03-29 00:00:00+00:00
+C215,Encaminhar à instrução,2022-03-29 00:00:00+00:00
+C215,Emitir parecer técnico,2022-04-09 00:00:00+00:00
+C215,Emitir parecer jurídico,2022-04-24 00:00:00+00:00
+C215,Devolver para ajuste,2022-04-27 00:00:00+00:00
+C215,Encaminhar à instrução,2022-04-27 00:00:00+00:00
+C215,Emitir parecer jurídico,2022-05-06 00:00:00+00:00
+C215,Emitir parecer técnico,2022-05-10 00:00:00+00:00
+C215,Aprovar aditivo,2022-05-13 00:00:00+00:00
+C215,Assinar TA fora da vigência,2022-05-16 00:00:00+00:00
+C215,Publicar extrato,2022-05-25 00:00:00+00:00
+C216,Registrar justificativa,2023-06-18 00:00:00+00:00
+C216,Encaminhar à instrução,2023-06-18 00:00:00+00:00
+C216,Emitir parecer técnico,2023-06-27 00:00:00+00:00
+C216,Emitir parecer jurídico,2023-07-09 00:00:00+00:00
+C216,Devolver para ajuste,2023-07-10 00:00:00+00:00
+C216,Encaminhar à instrução,2023-07-11 00:00:00+00:00
+C216,Emitir parecer técnico,2023-07-16 00:00:00+00:00
+C216,Emitir parecer jurídico,2023-07-31 00:00:00+00:00
+C216,Aprovar aditivo,2023-08-05 00:00:00+00:00
+C216,Assinar TA na vigência,2023-08-06 00:00:00+00:00
+C216,Publicar extrato,2023-08-10 00:00:00+00:00
+C217,Registrar justificativa,2023-06-10 00:00:00+00:00
+C217,Encaminhar à instrução,2023-06-11 00:00:00+00:00
+C217,Emitir parecer jurídico,2023-06-21 00:00:00+00:00
+C217,Emitir parecer técnico,2023-06-30 00:00:00+00:00
+C217,Aprovar aditivo,2023-07-03 00:00:00+00:00
+C217,Assinar TA fora da vigência,2023-07-09 00:00:00+00:00
+C217,Publicar extrato,2023-07-17 00:00:00+00:00
+C218,Registrar justificativa,2022-03-12 00:00:00+00:00
+C218,Encaminhar à instrução,2022-03-13 00:00:00+00:00
+C218,Emitir parecer técnico,2022-03-26 00:00:00+00:00
+C218,Emitir parecer jurídico,2022-03-30 00:00:00+00:00
+C218,Devolver para ajuste,2022-04-02 00:00:00+00:00
+C218,Encaminhar à instrução,2022-04-03 00:00:00+00:00
+C218,Emitir parecer jurídico,2022-04-13 00:00:00+00:00
+C218,Emitir parecer técnico,2022-04-24 00:00:00+00:00
+C218,Devolver para ajuste,2022-04-27 00:00:00+00:00
+C218,Encaminhar à instrução,2022-04-27 00:00:00+00:00
+C218,Emitir parecer técnico,2022-05-12 00:00:00+00:00
+C218,Emitir parecer jurídico,2022-05-15 00:00:00+00:00
+C218,Aprovar aditivo,2022-05-20 00:00:00+00:00
+C218,Assinar TA fora da vigência,2022-05-26 00:00:00+00:00
+C218,Publicar extrato,2022-06-04 00:00:00+00:00
+C219,Registrar justificativa,2022-10-21 00:00:00+00:00
+C219,Encaminhar à instrução,2022-10-22 00:00:00+00:00
+C219,Emitir parecer técnico,2022-10-25 00:00:00+00:00
+C219,Emitir parecer jurídico,2022-10-31 00:00:00+00:00
+C219,Aprovar aditivo,2022-11-01 00:00:00+00:00
+C219,Publicar extrato,2022-11-03 00:00:00+00:00
+C219,Assinar TA na vigência,2022-11-07 00:00:00+00:00
+C220,Registrar justificativa,2023-04-20 00:00:00+00:00
+C220,Encaminhar à instrução,2023-04-21 00:00:00+00:00
+C220,Emitir parecer técnico,2023-05-05 00:00:00+00:00
+C220,Emitir parecer jurídico,2023-05-23 00:00:00+00:00
+C220,Aprovar aditivo,2023-05-25 00:00:00+00:00
+C220,Assinar TA fora da vigência,2023-05-26 00:00:00+00:00
+C220,Publicar extrato,2023-05-28 00:00:00+00:00
+C221,Registrar justificativa,2022-08-27 00:00:00+00:00
+C221,Encaminhar à instrução,2022-08-28 00:00:00+00:00
+C221,Emitir parecer jurídico,2022-09-12 00:00:00+00:00
+C221,Emitir parecer técnico,2022-09-23 00:00:00+00:00
+C221,Aprovar aditivo,2022-09-25 00:00:00+00:00
+C221,Assinar TA fora da vigência,2022-09-26 00:00:00+00:00
+C221,Publicar extrato,2022-10-05 00:00:00+00:00
+C222,Registrar justificativa,2022-03-06 00:00:00+00:00
+C222,Encaminhar à instrução,2022-03-06 00:00:00+00:00
+C222,Emitir parecer técnico,2022-03-16 00:00:00+00:00
+C222,Emitir parecer jurídico,2022-03-19 00:00:00+00:00
+C222,Devolver para ajuste,2022-03-21 00:00:00+00:00
+C222,Encaminhar à instrução,2022-03-22 00:00:00+00:00
+C222,Emitir parecer técnico,2022-04-04 00:00:00+00:00
+C222,Emitir parecer jurídico,2022-04-11 00:00:00+00:00
+C222,Aprovar aditivo,2022-04-14 00:00:00+00:00
+C222,Assinar TA na vigência,2022-04-22 00:00:00+00:00
+C222,Publicar extrato,2022-04-26 00:00:00+00:00
+C223,Registrar justificativa,2022-08-06 00:00:00+00:00
+C223,Encaminhar à instrução,2022-08-07 00:00:00+00:00
+C223,Emitir parecer técnico,2022-08-15 00:00:00+00:00
+C223,Emitir parecer jurídico,2022-08-28 00:00:00+00:00
+C223,Devolver para ajuste,2022-08-29 00:00:00+00:00
+C223,Encaminhar à instrução,2022-08-29 00:00:00+00:00
+C223,Emitir parecer técnico,2022-09-08 00:00:00+00:00
+C223,Emitir parecer jurídico,2022-09-21 00:00:00+00:00
+C223,Aprovar aditivo,2022-09-25 00:00:00+00:00
+C223,Assinar TA na vigência,2022-09-28 00:00:00+00:00
+C223,Publicar extrato,2022-10-01 00:00:00+00:00
+C224,Registrar justificativa,2022-12-08 00:00:00+00:00
+C224,Encaminhar à instrução,2022-12-08 00:00:00+00:00
+C224,Emitir parecer técnico,2022-12-13 00:00:00+00:00
+C224,Emitir parecer jurídico,2022-12-27 00:00:00+00:00
+C224,Aprovar aditivo,2023-01-01 00:00:00+00:00
+C224,Assinar TA fora da vigência,2023-01-05 00:00:00+00:00
+C224,Publicar extrato,2023-01-12 00:00:00+00:00
+C225,Registrar justificativa,2022-05-14 00:00:00+00:00
+C225,Encaminhar à instrução,2022-05-15 00:00:00+00:00
+C225,Emitir parecer jurídico,2022-05-26 00:00:00+00:00
+C225,Emitir parecer técnico,2022-06-07 00:00:00+00:00
+C225,Devolver para ajuste,2022-06-11 00:00:00+00:00
+C225,Encaminhar à instrução,2022-06-12 00:00:00+00:00
+C225,Emitir parecer jurídico,2022-06-23 00:00:00+00:00
+C225,Emitir parecer técnico,2022-07-06 00:00:00+00:00
+C225,Devolver para ajuste,2022-07-09 00:00:00+00:00
+C225,Encaminhar à instrução,2022-07-10 00:00:00+00:00
+C225,Emitir parecer jurídico,2022-07-19 00:00:00+00:00
+C225,Emitir parecer técnico,2022-07-22 00:00:00+00:00
+C225,Devolver para ajuste,2022-07-24 00:00:00+00:00
+C225,Encaminhar à instrução,2022-07-25 00:00:00+00:00
+C225,Emitir parecer jurídico,2022-08-12 00:00:00+00:00
+C225,Emitir parecer técnico,2022-08-15 00:00:00+00:00
+C225,Aprovar aditivo,2022-08-17 00:00:00+00:00
+C225,Assinar TA fora da vigência,2022-08-23 00:00:00+00:00
+C225,Publicar extrato,2022-08-30 00:00:00+00:00
+C226,Registrar justificativa,2023-06-12 00:00:00+00:00
+C226,Encaminhar à instrução,2023-06-13 00:00:00+00:00
+C226,Emitir parecer jurídico,2023-06-28 00:00:00+00:00
+C226,Emitir parecer técnico,2023-07-10 00:00:00+00:00
+C226,Devolver para ajuste,2023-07-14 00:00:00+00:00
+C226,Encaminhar à instrução,2023-07-14 00:00:00+00:00
+C226,Emitir parecer jurídico,2023-07-27 00:00:00+00:00
+C226,Emitir parecer técnico,2023-07-31 00:00:00+00:00
+C226,Aprovar aditivo,2023-08-03 00:00:00+00:00
+C226,Assinar TA fora da vigência,2023-08-06 00:00:00+00:00
+C226,Publicar extrato,2023-08-16 00:00:00+00:00
+C227,Registrar justificativa,2023-02-04 00:00:00+00:00
+C227,Encaminhar à instrução,2023-02-05 00:00:00+00:00
+C227,Emitir parecer técnico,2023-02-10 00:00:00+00:00
+C227,Emitir parecer jurídico,2023-02-13 00:00:00+00:00
+C227,Aprovar aditivo,2023-02-16 00:00:00+00:00
+C227,Assinar TA fora da vigência,2023-02-19 00:00:00+00:00
+C227,Publicar extrato,2023-02-22 00:00:00+00:00
+C228,Registrar justificativa,2022-10-09 00:00:00+00:00
+C228,Encaminhar à instrução,2022-10-09 00:00:00+00:00
+C228,Emitir parecer jurídico,2022-10-25 00:00:00+00:00
+C228,Emitir parecer técnico,2022-11-07 00:00:00+00:00
+C228,Aprovar aditivo,2022-11-10 00:00:00+00:00
+C228,Publicar extrato,2022-11-16 00:00:00+00:00
+C228,Assinar TA na vigência,2022-11-22 00:00:00+00:00
+C229,Registrar justificativa,2021-12-29 00:00:00+00:00
+C229,Encaminhar à instrução,2021-12-29 00:00:00+00:00
+C229,Emitir parecer técnico,2022-01-06 00:00:00+00:00
+C229,Emitir parecer jurídico,2022-01-16 00:00:00+00:00
+C229,Aprovar aditivo,2022-01-17 00:00:00+00:00
+C229,Assinar TA na vigência,2022-01-19 00:00:00+00:00
+C229,Publicar extrato,2022-01-23 00:00:00+00:00
+C230,Registrar justificativa,2022-10-20 00:00:00+00:00
+C230,Encaminhar à instrução,2022-10-20 00:00:00+00:00
+C230,Emitir parecer jurídico,2022-10-24 00:00:00+00:00
+C230,Emitir parecer técnico,2022-11-05 00:00:00+00:00
+C230,Devolver para ajuste,2022-11-07 00:00:00+00:00
+C230,Encaminhar à instrução,2022-11-08 00:00:00+00:00
+C230,Emitir parecer técnico,2022-11-16 00:00:00+00:00
+C230,Emitir parecer jurídico,2022-11-21 00:00:00+00:00
+C230,Aprovar aditivo,2022-11-24 00:00:00+00:00
+C230,Assinar TA fora da vigência,2022-11-27 00:00:00+00:00
+C230,Publicar extrato,2022-12-07 00:00:00+00:00
+C231,Registrar justificativa,2023-02-05 00:00:00+00:00
+C231,Encaminhar à instrução,2023-02-06 00:00:00+00:00
+C231,Emitir parecer técnico,2023-02-14 00:00:00+00:00
+C231,Devolver para ajuste,2023-02-17 00:00:00+00:00
+C231,Encaminhar à instrução,2023-02-17 00:00:00+00:00
+C231,Emitir parecer jurídico,2023-03-02 00:00:00+00:00
+C231,Emitir parecer técnico,2023-03-05 00:00:00+00:00
+C231,Devolver para ajuste,2023-03-07 00:00:00+00:00
+C231,Encaminhar à instrução,2023-03-07 00:00:00+00:00
+C231,Emitir parecer jurídico,2023-03-16 00:00:00+00:00
+C231,Emitir parecer técnico,2023-03-29 00:00:00+00:00
+C231,Aprovar aditivo,2023-04-02 00:00:00+00:00
+C231,Assinar TA na vigência,2023-04-05 00:00:00+00:00
+C231,Publicar extrato,2023-04-11 00:00:00+00:00
+C232,Registrar justificativa,2023-04-13 00:00:00+00:00
+C232,Encaminhar à instrução,2023-04-14 00:00:00+00:00
+C232,Emitir parecer jurídico,2023-04-18 00:00:00+00:00
+C232,Emitir parecer técnico,2023-04-21 00:00:00+00:00
+C232,Aprovar aditivo,2023-04-22 00:00:00+00:00
+C232,Publicar extrato,2023-05-01 00:00:00+00:00
+C232,Assinar TA na vigência,2023-05-08 00:00:00+00:00
+C233,Registrar justificativa,2021-12-23 00:00:00+00:00
+C233,Encaminhar à instrução,2021-12-24 00:00:00+00:00
+C233,Emitir parecer técnico,2022-01-03 00:00:00+00:00
+C233,Emitir parecer jurídico,2022-01-12 00:00:00+00:00
+C233,Aprovar aditivo,2022-01-16 00:00:00+00:00
+C233,Assinar TA fora da vigência,2022-01-24 00:00:00+00:00
+C233,Publicar extrato,2022-01-31 00:00:00+00:00
+C234,Registrar justificativa,2022-04-30 00:00:00+00:00
+C234,Encaminhar à instrução,2022-05-01 00:00:00+00:00
+C234,Emitir parecer jurídico,2022-05-18 00:00:00+00:00
+C234,Emitir parecer técnico,2022-05-27 00:00:00+00:00
+C234,Aprovar aditivo,2022-05-29 00:00:00+00:00
+C234,Assinar TA fora da vigência,2022-06-04 00:00:00+00:00
+C234,Publicar extrato,2022-06-08 00:00:00+00:00
+C235,Registrar justificativa,2022-08-20 00:00:00+00:00
+C235,Encaminhar à instrução,2022-08-21 00:00:00+00:00
+C235,Emitir parecer jurídico,2022-08-30 00:00:00+00:00
+C235,Emitir parecer técnico,2022-09-11 00:00:00+00:00
+C235,Aprovar aditivo,2022-09-16 00:00:00+00:00
+C235,Assinar TA na vigência,2022-09-18 00:00:00+00:00
+C235,Publicar extrato,2022-09-24 00:00:00+00:00
+C236,Registrar justificativa,2022-12-13 00:00:00+00:00
+C236,Encaminhar à instrução,2022-12-13 00:00:00+00:00
+C236,Emitir parecer técnico,2022-12-25 00:00:00+00:00
+C236,Emitir parecer jurídico,2023-01-01 00:00:00+00:00
+C236,Aprovar aditivo,2023-01-05 00:00:00+00:00
+C236,Assinar TA fora da vigência,2023-01-09 00:00:00+00:00
+C236,Publicar extrato,2023-01-14 00:00:00+00:00
+C237,Registrar justificativa,2022-11-09 00:00:00+00:00
+C237,Encaminhar à instrução,2022-11-09 00:00:00+00:00
+C237,Emitir parecer técnico,2022-11-22 00:00:00+00:00
+C237,Emitir parecer jurídico,2022-12-04 00:00:00+00:00
+C237,Aprovar aditivo,2022-12-06 00:00:00+00:00
+C237,Assinar TA fora da vigência,2022-12-11 00:00:00+00:00
+C237,Publicar extrato,2022-12-20 00:00:00+00:00
+C238,Registrar justificativa,2021-10-30 00:00:00+00:00
+C238,Encaminhar à instrução,2021-10-31 00:00:00+00:00
+C238,Emitir parecer técnico,2021-11-05 00:00:00+00:00
+C238,Emitir parecer jurídico,2021-11-20 00:00:00+00:00
+C238,Aprovar aditivo,2021-11-23 00:00:00+00:00
+C238,Assinar TA fora da vigência,2021-12-01 00:00:00+00:00
+C238,Publicar extrato,2021-12-09 00:00:00+00:00
+C239,Registrar justificativa,2023-06-20 00:00:00+00:00
+C239,Encaminhar à instrução,2023-06-20 00:00:00+00:00
+C239,Emitir parecer jurídico,2023-07-08 00:00:00+00:00
+C239,Emitir parecer técnico,2023-07-14 00:00:00+00:00
+C239,Aprovar aditivo,2023-07-17 00:00:00+00:00
+C239,Assinar TA na vigência,2023-07-19 00:00:00+00:00
+C239,Publicar extrato,2023-07-23 00:00:00+00:00
+C240,Registrar justificativa,2022-09-02 00:00:00+00:00
+C240,Encaminhar à instrução,2022-09-02 00:00:00+00:00
+C240,Emitir parecer jurídico,2022-09-07 00:00:00+00:00
+C240,Emitir parecer técnico,2022-09-21 00:00:00+00:00
+C240,Aprovar aditivo,2022-09-24 00:00:00+00:00
+C240,Assinar TA fora da vigência,2022-09-30 00:00:00+00:00
+C240,Publicar extrato,2022-10-03 00:00:00+00:00
+C241,Registrar justificativa,2022-06-01 00:00:00+00:00
+C241,Encaminhar à instrução,2022-06-02 00:00:00+00:00
+C241,Emitir parecer técnico,2022-06-07 00:00:00+00:00
+C241,Emitir parecer jurídico,2022-06-14 00:00:00+00:00
+C241,Aprovar aditivo,2022-06-15 00:00:00+00:00
+C241,Assinar TA na vigência,2022-06-21 00:00:00+00:00
+C241,Publicar extrato,2022-07-01 00:00:00+00:00
+C242,Registrar justificativa,2021-12-31 00:00:00+00:00
+C242,Encaminhar à instrução,2021-12-31 00:00:00+00:00
+C242,Emitir parecer técnico,2022-01-08 00:00:00+00:00
+C242,Emitir parecer jurídico,2022-01-21 00:00:00+00:00
+C242,Aprovar aditivo,2022-01-23 00:00:00+00:00
+C242,Assinar TA fora da vigência,2022-01-26 00:00:00+00:00
+C242,Publicar extrato,2022-01-30 00:00:00+00:00
+C243,Registrar justificativa,2022-04-19 00:00:00+00:00
+C243,Encaminhar à instrução,2022-04-20 00:00:00+00:00
+C243,Emitir parecer técnico,2022-04-28 00:00:00+00:00
+C243,Emitir parecer jurídico,2022-05-01 00:00:00+00:00
+C243,Devolver para ajuste,2022-05-02 00:00:00+00:00
+C243,Encaminhar à instrução,2022-05-03 00:00:00+00:00
+C243,Emitir parecer técnico,2022-05-14 00:00:00+00:00
+C243,Emitir parecer jurídico,2022-05-23 00:00:00+00:00
+C243,Aprovar aditivo,2022-05-24 00:00:00+00:00
+C243,Assinar TA fora da vigência,2022-05-31 00:00:00+00:00
+C243,Publicar extrato,2022-06-04 00:00:00+00:00
+C244,Registrar justificativa,2022-03-09 00:00:00+00:00
+C244,Encaminhar à instrução,2022-03-10 00:00:00+00:00
+C244,Emitir parecer técnico,2022-03-18 00:00:00+00:00
+C244,Aprovar aditivo,2022-03-22 00:00:00+00:00
+C244,Assinar TA fora da vigência,2022-03-24 00:00:00+00:00
+C244,Publicar extrato,2022-04-02 00:00:00+00:00
+C245,Registrar justificativa,2022-06-24 00:00:00+00:00
+C245,Encaminhar à instrução,2022-06-24 00:00:00+00:00
+C245,Emitir parecer jurídico,2022-07-03 00:00:00+00:00
+C245,Emitir parecer técnico,2022-07-07 00:00:00+00:00
+C245,Aprovar aditivo,2022-07-08 00:00:00+00:00
+C245,Assinar TA fora da vigência,2022-07-10 00:00:00+00:00
+C245,Publicar extrato,2022-07-19 00:00:00+00:00
+C246,Registrar justificativa,2023-04-21 00:00:00+00:00
+C246,Encaminhar à instrução,2023-04-21 00:00:00+00:00
+C246,Emitir parecer técnico,2023-04-30 00:00:00+00:00
+C246,Emitir parecer jurídico,2023-05-14 00:00:00+00:00
+C246,Aprovar aditivo,2023-05-19 00:00:00+00:00
+C246,Assinar TA fora da vigência,2023-05-23 00:00:00+00:00
+C246,Publicar extrato,2023-06-02 00:00:00+00:00
+C247,Registrar justificativa,2022-01-15 00:00:00+00:00
+C247,Encaminhar à instrução,2022-01-16 00:00:00+00:00
+C247,Emitir parecer técnico,2022-01-20 00:00:00+00:00
+C247,Emitir parecer jurídico,2022-01-26 00:00:00+00:00
+C247,Aprovar aditivo,2022-01-28 00:00:00+00:00
+C247,Assinar TA fora da vigência,2022-02-02 00:00:00+00:00
+C247,Publicar extrato,2022-02-09 00:00:00+00:00
+C248,Registrar justificativa,2023-03-07 00:00:00+00:00
+C248,Encaminhar à instrução,2023-03-08 00:00:00+00:00
+C248,Emitir parecer técnico,2023-03-12 00:00:00+00:00
+C248,Emitir parecer jurídico,2023-03-21 00:00:00+00:00
+C248,Aprovar aditivo,2023-03-22 00:00:00+00:00
+C248,Assinar TA fora da vigência,2023-03-28 00:00:00+00:00
+C248,Publicar extrato,2023-03-31 00:00:00+00:00
+C249,Registrar justificativa,2021-11-18 00:00:00+00:00
+C249,Encaminhar à instrução,2021-11-19 00:00:00+00:00
+C249,Emitir parecer jurídico,2021-12-03 00:00:00+00:00
+C249,Emitir parecer técnico,2021-12-14 00:00:00+00:00
+C249,Devolver para ajuste,2021-12-15 00:00:00+00:00
+C249,Encaminhar à instrução,2021-12-16 00:00:00+00:00
+C249,Emitir parecer técnico,2021-12-30 00:00:00+00:00
+C249,Emitir parecer jurídico,2022-01-06 00:00:00+00:00
+C249,Devolver para ajuste,2022-01-10 00:00:00+00:00
+C249,Encaminhar à instrução,2022-01-11 00:00:00+00:00
+C249,Emitir parecer jurídico,2022-01-29 00:00:00+00:00
+C249,Emitir parecer técnico,2022-02-07 00:00:00+00:00
+C249,Aprovar aditivo,2022-02-10 00:00:00+00:00
+C249,Assinar TA fora da vigência,2022-02-16 00:00:00+00:00
+C249,Publicar extrato,2022-02-20 00:00:00+00:00
+C250,Registrar justificativa,2022-05-30 00:00:00+00:00
+C250,Encaminhar à instrução,2022-05-30 00:00:00+00:00
+C250,Emitir parecer técnico,2022-06-03 00:00:00+00:00
+C250,Emitir parecer jurídico,2022-06-10 00:00:00+00:00
+C250,Aprovar aditivo,2022-06-13 00:00:00+00:00
+C250,Assinar TA na vigência,2022-06-17 00:00:00+00:00
+C250,Publicar extrato,2022-06-25 00:00:00+00:00
+C251,Registrar justificativa,2023-05-27 00:00:00+00:00
+C251,Encaminhar à instrução,2023-05-28 00:00:00+00:00
+C251,Emitir parecer técnico,2023-06-10 00:00:00+00:00
+C251,Emitir parecer jurídico,2023-06-28 00:00:00+00:00
+C251,Aprovar aditivo,2023-06-30 00:00:00+00:00
+C251,Assinar TA fora da vigência,2023-07-06 00:00:00+00:00
+C251,Publicar extrato,2023-07-12 00:00:00+00:00
+C252,Registrar justificativa,2023-04-08 00:00:00+00:00
+C252,Encaminhar à instrução,2023-04-09 00:00:00+00:00
+C252,Emitir parecer técnico,2023-04-21 00:00:00+00:00
+C252,Devolver para ajuste,2023-04-23 00:00:00+00:00
+C252,Encaminhar à instrução,2023-04-23 00:00:00+00:00
+C252,Emitir parecer técnico,2023-05-06 00:00:00+00:00
+C252,Emitir parecer jurídico,2023-05-17 00:00:00+00:00
+C252,Aprovar aditivo,2023-05-19 00:00:00+00:00
+C252,Assinar TA fora da vigência,2023-05-23 00:00:00+00:00
+C252,Publicar extrato,2023-05-28 00:00:00+00:00
+C253,Registrar justificativa,2022-04-28 00:00:00+00:00
+C253,Encaminhar à instrução,2022-04-28 00:00:00+00:00
+C253,Emitir parecer técnico,2022-05-11 00:00:00+00:00
+C253,Emitir parecer jurídico,2022-05-28 00:00:00+00:00
+C253,Devolver para ajuste,2022-05-29 00:00:00+00:00
+C253,Encaminhar à instrução,2022-05-30 00:00:00+00:00
+C253,Emitir parecer jurídico,2022-06-11 00:00:00+00:00
+C253,Emitir parecer técnico,2022-06-23 00:00:00+00:00
+C253,Aprovar aditivo,2022-06-25 00:00:00+00:00
+C253,Assinar TA fora da vigência,2022-06-30 00:00:00+00:00
+C253,Publicar extrato,2022-07-04 00:00:00+00:00
+C254,Registrar justificativa,2021-12-19 00:00:00+00:00
+C254,Encaminhar à instrução,2021-12-19 00:00:00+00:00
+C254,Emitir parecer jurídico,2021-12-26 00:00:00+00:00
+C254,Emitir parecer técnico,2022-01-02 00:00:00+00:00
+C254,Aprovar aditivo,2022-01-07 00:00:00+00:00
+C254,Assinar TA fora da vigência,2022-01-13 00:00:00+00:00
+C254,Publicar extrato,2022-01-23 00:00:00+00:00
+C255,Registrar justificativa,2022-10-19 00:00:00+00:00
+C255,Encaminhar à instrução,2022-10-20 00:00:00+00:00
+C255,Emitir parecer jurídico,2022-10-28 00:00:00+00:00
+C255,Emitir parecer técnico,2022-11-03 00:00:00+00:00
+C255,Aprovar aditivo,2022-11-04 00:00:00+00:00
+C255,Assinar TA fora da vigência,2022-11-10 00:00:00+00:00
+C255,Publicar extrato,2022-11-12 00:00:00+00:00
+C256,Registrar justificativa,2022-03-31 00:00:00+00:00
+C256,Encaminhar à instrução,2022-03-31 00:00:00+00:00
+C256,Emitir parecer técnico,2022-04-13 00:00:00+00:00
+C256,Emitir parecer jurídico,2022-05-01 00:00:00+00:00
+C256,Aprovar aditivo,2022-05-02 00:00:00+00:00
+C256,Assinar TA fora da vigência,2022-05-06 00:00:00+00:00
+C256,Publicar extrato,2022-05-10 00:00:00+00:00
+C257,Registrar justificativa,2022-09-21 00:00:00+00:00
+C257,Encaminhar à instrução,2022-09-21 00:00:00+00:00
+C257,Emitir parecer jurídico,2022-10-10 00:00:00+00:00
+C257,Emitir parecer técnico,2022-10-13 00:00:00+00:00
+C257,Aprovar aditivo,2022-10-15 00:00:00+00:00
+C257,Assinar TA fora da vigência,2022-10-17 00:00:00+00:00
+C257,Publicar extrato,2022-10-19 00:00:00+00:00
+C258,Registrar justificativa,2023-03-04 00:00:00+00:00
+C258,Encaminhar à instrução,2023-03-04 00:00:00+00:00
+C258,Emitir parecer técnico,2023-03-08 00:00:00+00:00
+C258,Emitir parecer jurídico,2023-03-16 00:00:00+00:00
+C258,Aprovar aditivo,2023-03-19 00:00:00+00:00
+C258,Assinar TA fora da vigência,2023-03-21 00:00:00+00:00
+C258,Publicar extrato,2023-03-24 00:00:00+00:00
+C259,Registrar justificativa,2021-11-12 00:00:00+00:00
+C259,Encaminhar à instrução,2021-11-12 00:00:00+00:00
+C259,Emitir parecer jurídico,2021-11-24 00:00:00+00:00
+C259,Emitir parecer técnico,2021-11-30 00:00:00+00:00
+C259,Devolver para ajuste,2021-12-04 00:00:00+00:00
+C259,Encaminhar à instrução,2021-12-04 00:00:00+00:00
+C259,Emitir parecer técnico,2021-12-14 00:00:00+00:00
+C259,Emitir parecer jurídico,2021-12-28 00:00:00+00:00
+C259,Aprovar aditivo,2022-01-01 00:00:00+00:00
+C259,Assinar TA fora da vigência,2022-01-04 00:00:00+00:00
+C259,Publicar extrato,2022-01-12 00:00:00+00:00
+C260,Registrar justificativa,2022-05-31 00:00:00+00:00
+C260,Encaminhar à instrução,2022-05-31 00:00:00+00:00
+C260,Emitir parecer jurídico,2022-06-19 00:00:00+00:00
+C260,Emitir parecer técnico,2022-06-29 00:00:00+00:00
+C260,Aprovar aditivo,2022-07-03 00:00:00+00:00
+C260,Assinar TA fora da vigência,2022-07-09 00:00:00+00:00
+C260,Publicar extrato,2022-07-14 00:00:00+00:00
+C261,Registrar justificativa,2022-03-18 00:00:00+00:00
+C261,Encaminhar à instrução,2022-03-18 00:00:00+00:00
+C261,Emitir parecer técnico,2022-03-27 00:00:00+00:00
+C261,Aprovar aditivo,2022-03-30 00:00:00+00:00
+C261,Assinar TA fora da vigência,2022-04-02 00:00:00+00:00
+C261,Publicar extrato,2022-04-08 00:00:00+00:00
+C262,Registrar justificativa,2021-11-27 00:00:00+00:00
+C262,Encaminhar à instrução,2021-11-28 00:00:00+00:00
+C262,Emitir parecer jurídico,2021-12-01 00:00:00+00:00
+C262,Emitir parecer técnico,2021-12-12 00:00:00+00:00
+C262,Devolver para ajuste,2021-12-16 00:00:00+00:00
+C262,Encaminhar à instrução,2021-12-16 00:00:00+00:00
+C262,Emitir parecer jurídico,2021-12-30 00:00:00+00:00
+C262,Emitir parecer técnico,2022-01-10 00:00:00+00:00
+C262,Aprovar aditivo,2022-01-11 00:00:00+00:00
+C262,Publicar extrato,2022-01-13 00:00:00+00:00
+C262,Assinar TA fora da vigência,2022-01-17 00:00:00+00:00
+C263,Registrar justificativa,2021-12-15 00:00:00+00:00
+C263,Encaminhar à instrução,2021-12-15 00:00:00+00:00
+C263,Emitir parecer jurídico,2022-01-03 00:00:00+00:00
+C263,Emitir parecer técnico,2022-01-11 00:00:00+00:00
+C263,Aprovar aditivo,2022-01-16 00:00:00+00:00
+C263,Assinar TA na vigência,2022-01-17 00:00:00+00:00
+C263,Publicar extrato,2022-01-21 00:00:00+00:00
+C264,Registrar justificativa,2022-08-22 00:00:00+00:00
+C264,Encaminhar à instrução,2022-08-23 00:00:00+00:00
+C264,Emitir parecer técnico,2022-09-02 00:00:00+00:00
+C264,Devolver para ajuste,2022-09-05 00:00:00+00:00
+C264,Encaminhar à instrução,2022-09-06 00:00:00+00:00
+C264,Emitir parecer jurídico,2022-09-13 00:00:00+00:00
+C264,Emitir parecer técnico,2022-09-19 00:00:00+00:00
+C264,Aprovar aditivo,2022-09-24 00:00:00+00:00
+C264,Assinar TA fora da vigência,2022-09-27 00:00:00+00:00
+C264,Publicar extrato,2022-10-02 00:00:00+00:00
+C265,Registrar justificativa,2022-02-01 00:00:00+00:00
+C265,Encaminhar à instrução,2022-02-01 00:00:00+00:00
+C265,Emitir parecer técnico,2022-02-05 00:00:00+00:00
+C265,Emitir parecer jurídico,2022-02-10 00:00:00+00:00
+C265,Aprovar aditivo,2022-02-15 00:00:00+00:00
+C265,Publicar extrato,2022-02-17 00:00:00+00:00
+C265,Assinar TA fora da vigência,2022-02-18 00:00:00+00:00
+C266,Registrar justificativa,2023-01-13 00:00:00+00:00
+C266,Encaminhar à instrução,2023-01-14 00:00:00+00:00
+C266,Emitir parecer jurídico,2023-01-26 00:00:00+00:00
+C266,Emitir parecer técnico,2023-02-08 00:00:00+00:00
+C266,Aprovar aditivo,2023-02-10 00:00:00+00:00
+C266,Assinar TA fora da vigência,2023-02-18 00:00:00+00:00
+C266,Publicar extrato,2023-02-20 00:00:00+00:00
+C267,Registrar justificativa,2022-10-28 00:00:00+00:00
+C267,Encaminhar à instrução,2022-10-29 00:00:00+00:00
+C267,Emitir parecer técnico,2022-11-10 00:00:00+00:00
+C267,Emitir parecer jurídico,2022-11-21 00:00:00+00:00
+C267,Aprovar aditivo,2022-11-24 00:00:00+00:00
+C267,Assinar TA fora da vigência,2022-11-27 00:00:00+00:00
+C267,Publicar extrato,2022-12-06 00:00:00+00:00
+C268,Registrar justificativa,2022-08-06 00:00:00+00:00
+C268,Encaminhar à instrução,2022-08-06 00:00:00+00:00
+C268,Emitir parecer jurídico,2022-08-09 00:00:00+00:00
+C268,Emitir parecer técnico,2022-08-22 00:00:00+00:00
+C268,Aprovar aditivo,2022-08-25 00:00:00+00:00
+C268,Assinar TA na vigência,2022-08-30 00:00:00+00:00
+C268,Publicar extrato,2022-09-03 00:00:00+00:00
+C269,Registrar justificativa,2023-05-13 00:00:00+00:00
+C269,Encaminhar à instrução,2023-05-14 00:00:00+00:00
+C269,Emitir parecer técnico,2023-05-27 00:00:00+00:00
+C269,Emitir parecer jurídico,2023-06-11 00:00:00+00:00
+C269,Assinar TA na vigência,2023-06-13 00:00:00+00:00
+C269,Publicar extrato,2023-06-22 00:00:00+00:00
+C270,Registrar justificativa,2023-04-13 00:00:00+00:00
+C270,Encaminhar à instrução,2023-04-14 00:00:00+00:00
+C270,Emitir parecer técnico,2023-04-24 00:00:00+00:00
+C270,Emitir parecer jurídico,2023-04-27 00:00:00+00:00
+C270,Aprovar aditivo,2023-04-29 00:00:00+00:00
+C270,Assinar TA fora da vigência,2023-05-02 00:00:00+00:00
+C270,Publicar extrato,2023-05-12 00:00:00+00:00
+C271,Registrar justificativa,2022-01-07 00:00:00+00:00
+C271,Encaminhar à instrução,2022-01-07 00:00:00+00:00
+C271,Emitir parecer técnico,2022-01-12 00:00:00+00:00
+C271,Emitir parecer jurídico,2022-01-23 00:00:00+00:00
+C271,Aprovar aditivo,2022-01-26 00:00:00+00:00
+C271,Assinar TA na vigência,2022-01-27 00:00:00+00:00
+C271,Publicar extrato,2022-02-01 00:00:00+00:00
+C272,Registrar justificativa,2021-12-16 00:00:00+00:00
+C272,Encaminhar à instrução,2021-12-17 00:00:00+00:00
+C272,Emitir parecer jurídico,2021-12-24 00:00:00+00:00
+C272,Emitir parecer técnico,2021-12-30 00:00:00+00:00
+C272,Devolver para ajuste,2022-01-02 00:00:00+00:00
+C272,Encaminhar à instrução,2022-01-03 00:00:00+00:00
+C272,Emitir parecer jurídico,2022-01-11 00:00:00+00:00
+C272,Emitir parecer técnico,2022-01-21 00:00:00+00:00
+C272,Aprovar aditivo,2022-01-24 00:00:00+00:00
+C272,Assinar TA fora da vigência,2022-02-01 00:00:00+00:00
+C272,Publicar extrato,2022-02-10 00:00:00+00:00
+C273,Registrar justificativa,2022-03-16 00:00:00+00:00
+C273,Encaminhar à instrução,2022-03-17 00:00:00+00:00
+C273,Emitir parecer técnico,2022-03-28 00:00:00+00:00
+C273,Emitir parecer jurídico,2022-04-04 00:00:00+00:00
+C273,Aprovar aditivo,2022-04-06 00:00:00+00:00
+C273,Assinar TA fora da vigência,2022-04-08 00:00:00+00:00
+C273,Publicar extrato,2022-04-14 00:00:00+00:00
+C274,Registrar justificativa,2022-12-23 00:00:00+00:00
+C274,Encaminhar à instrução,2022-12-24 00:00:00+00:00
+C274,Emitir parecer técnico,2023-01-03 00:00:00+00:00
+C274,Emitir parecer jurídico,2023-01-14 00:00:00+00:00
+C274,Aprovar aditivo,2023-01-17 00:00:00+00:00
+C274,Assinar TA fora da vigência,2023-01-24 00:00:00+00:00
+C274,Publicar extrato,2023-01-26 00:00:00+00:00
+C275,Registrar justificativa,2022-04-22 00:00:00+00:00
+C275,Encaminhar à instrução,2022-04-22 00:00:00+00:00
+C275,Emitir parecer jurídico,2022-04-30 00:00:00+00:00
+C275,Emitir parecer técnico,2022-05-06 00:00:00+00:00
+C275,Devolver para ajuste,2022-05-09 00:00:00+00:00
+C275,Encaminhar à instrução,2022-05-09 00:00:00+00:00
+C275,Emitir parecer técnico,2022-05-13 00:00:00+00:00
+C275,Emitir parecer jurídico,2022-05-28 00:00:00+00:00
+C275,Assinar TA fora da vigência,2022-06-05 00:00:00+00:00
+C275,Publicar extrato,2022-06-11 00:00:00+00:00
+C276,Registrar justificativa,2022-11-22 00:00:00+00:00
+C276,Encaminhar à instrução,2022-11-23 00:00:00+00:00
+C276,Emitir parecer técnico,2022-12-03 00:00:00+00:00
+C276,Emitir parecer jurídico,2022-12-23 00:00:00+00:00
+C276,Aprovar aditivo,2022-12-27 00:00:00+00:00
+C276,Assinar TA fora da vigência,2023-01-03 00:00:00+00:00
+C276,Publicar extrato,2023-01-08 00:00:00+00:00
+C277,Registrar justificativa,2021-12-11 00:00:00+00:00
+C277,Encaminhar à instrução,2021-12-12 00:00:00+00:00
+C277,Emitir parecer jurídico,2021-12-21 00:00:00+00:00
+C277,Emitir parecer técnico,2022-01-01 00:00:00+00:00
+C277,Aprovar aditivo,2022-01-02 00:00:00+00:00
+C277,Assinar TA na vigência,2022-01-07 00:00:00+00:00
+C277,Publicar extrato,2022-01-15 00:00:00+00:00
+C278,Registrar justificativa,2022-09-09 00:00:00+00:00
+C278,Encaminhar à instrução,2022-09-09 00:00:00+00:00
+C278,Emitir parecer jurídico,2022-09-14 00:00:00+00:00
+C278,Emitir parecer técnico,2022-09-19 00:00:00+00:00
+C278,Aprovar aditivo,2022-09-24 00:00:00+00:00
+C278,Assinar TA fora da vigência,2022-10-02 00:00:00+00:00
+C278,Publicar extrato,2022-10-10 00:00:00+00:00
+C279,Registrar justificativa,2023-04-02 00:00:00+00:00
+C279,Encaminhar à instrução,2023-04-02 00:00:00+00:00
+C279,Emitir parecer técnico,2023-04-06 00:00:00+00:00
+C279,Emitir parecer jurídico,2023-04-10 00:00:00+00:00
+C279,Aprovar aditivo,2023-04-11 00:00:00+00:00
+C279,Assinar TA fora da vigência,2023-04-15 00:00:00+00:00
+C279,Publicar extrato,2023-04-24 00:00:00+00:00
+C280,Registrar justificativa,2022-04-15 00:00:00+00:00
+C280,Encaminhar à instrução,2022-04-16 00:00:00+00:00
+C280,Emitir parecer jurídico,2022-05-05 00:00:00+00:00
+C280,Emitir parecer técnico,2022-05-17 00:00:00+00:00
+C280,Aprovar aditivo,2022-05-21 00:00:00+00:00
+C280,Assinar TA fora da vigência,2022-05-23 00:00:00+00:00
+C280,Publicar extrato,2022-05-28 00:00:00+00:00
+C281,Registrar justificativa,2022-09-30 00:00:00+00:00
+C281,Encaminhar à instrução,2022-09-30 00:00:00+00:00
+C281,Emitir parecer técnico,2022-10-06 00:00:00+00:00
+C281,Emitir parecer jurídico,2022-10-13 00:00:00+00:00
+C281,Aprovar aditivo,2022-10-17 00:00:00+00:00
+C281,Assinar TA na vigência,2022-10-23 00:00:00+00:00
+C281,Publicar extrato,2022-10-31 00:00:00+00:00
+C282,Registrar justificativa,2023-03-13 00:00:00+00:00
+C282,Encaminhar à instrução,2023-03-13 00:00:00+00:00
+C282,Emitir parecer técnico,2023-03-16 00:00:00+00:00
+C282,Emitir parecer jurídico,2023-03-22 00:00:00+00:00
+C282,Aprovar aditivo,2023-03-27 00:00:00+00:00
+C282,Assinar TA fora da vigência,2023-04-03 00:00:00+00:00
+C282,Publicar extrato,2023-04-13 00:00:00+00:00
+C283,Registrar justificativa,2022-12-01 00:00:00+00:00
+C283,Encaminhar à instrução,2022-12-02 00:00:00+00:00
+C283,Emitir parecer técnico,2022-12-05 00:00:00+00:00
+C283,Emitir parecer jurídico,2022-12-08 00:00:00+00:00
+C283,Devolver para ajuste,2022-12-12 00:00:00+00:00
+C283,Encaminhar à instrução,2022-12-13 00:00:00+00:00
+C283,Emitir parecer jurídico,2022-12-28 00:00:00+00:00
+C283,Emitir parecer técnico,2023-01-07 00:00:00+00:00
+C283,Devolver para ajuste,2023-01-10 00:00:00+00:00
+C283,Encaminhar à instrução,2023-01-11 00:00:00+00:00
+C283,Emitir parecer técnico,2023-01-14 00:00:00+00:00
+C283,Emitir parecer jurídico,2023-01-25 00:00:00+00:00
+C283,Aprovar aditivo,2023-01-27 00:00:00+00:00
+C283,Publicar extrato,2023-01-29 00:00:00+00:00
+C283,Assinar TA fora da vigência,2023-02-04 00:00:00+00:00
+C284,Registrar justificativa,2023-04-21 00:00:00+00:00
+C284,Encaminhar à instrução,2023-04-22 00:00:00+00:00
+C284,Emitir parecer técnico,2023-05-01 00:00:00+00:00
+C284,Emitir parecer jurídico,2023-05-16 00:00:00+00:00
+C284,Aprovar aditivo,2023-05-19 00:00:00+00:00
+C284,Assinar TA fora da vigência,2023-05-21 00:00:00+00:00
+C284,Publicar extrato,2023-05-30 00:00:00+00:00
+C285,Registrar justificativa,2023-05-29 00:00:00+00:00
+C285,Encaminhar à instrução,2023-05-30 00:00:00+00:00
+C285,Emitir parecer jurídico,2023-06-08 00:00:00+00:00
+C285,Emitir parecer técnico,2023-06-17 00:00:00+00:00
+C285,Aprovar aditivo,2023-06-18 00:00:00+00:00
+C285,Assinar TA fora da vigência,2023-06-22 00:00:00+00:00
+C285,Publicar extrato,2023-06-26 00:00:00+00:00
+C286,Registrar justificativa,2023-05-02 00:00:00+00:00
+C286,Encaminhar à instrução,2023-05-03 00:00:00+00:00
+C286,Emitir parecer técnico,2023-05-17 00:00:00+00:00
+C286,Emitir parecer jurídico,2023-05-27 00:00:00+00:00
+C286,Aprovar aditivo,2023-05-30 00:00:00+00:00
+C286,Assinar TA fora da vigência,2023-06-06 00:00:00+00:00
+C286,Publicar extrato,2023-06-10 00:00:00+00:00
+C287,Registrar justificativa,2022-11-21 00:00:00+00:00
+C287,Encaminhar à instrução,2022-11-21 00:00:00+00:00
+C287,Emitir parecer jurídico,2022-12-03 00:00:00+00:00
+C287,Emitir parecer técnico,2022-12-16 00:00:00+00:00
+C287,Aprovar aditivo,2022-12-19 00:00:00+00:00
+C287,Assinar TA fora da vigência,2022-12-20 00:00:00+00:00
+C287,Publicar extrato,2022-12-28 00:00:00+00:00
+C288,Registrar justificativa,2022-11-07 00:00:00+00:00
+C288,Encaminhar à instrução,2022-11-08 00:00:00+00:00
+C288,Emitir parecer jurídico,2022-11-13 00:00:00+00:00
+C288,Emitir parecer técnico,2022-11-19 00:00:00+00:00
+C288,Aprovar aditivo,2022-11-21 00:00:00+00:00
+C288,Assinar TA fora da vigência,2022-11-29 00:00:00+00:00
+C288,Publicar extrato,2022-12-05 00:00:00+00:00
+C289,Registrar justificativa,2022-06-30 00:00:00+00:00
+C289,Encaminhar à instrução,2022-07-01 00:00:00+00:00
+C289,Emitir parecer técnico,2022-07-09 00:00:00+00:00
+C289,Emitir parecer jurídico,2022-07-20 00:00:00+00:00
+C289,Aprovar aditivo,2022-07-21 00:00:00+00:00
+C289,Publicar extrato,2022-07-26 00:00:00+00:00
+C289,Assinar TA na vigência,2022-07-28 00:00:00+00:00
+C290,Registrar justificativa,2023-03-12 00:00:00+00:00
+C290,Encaminhar à instrução,2023-03-12 00:00:00+00:00
+C290,Emitir parecer técnico,2023-03-23 00:00:00+00:00
+C290,Emitir parecer jurídico,2023-04-09 00:00:00+00:00
+C290,Aprovar aditivo,2023-04-10 00:00:00+00:00
+C290,Assinar TA fora da vigência,2023-04-12 00:00:00+00:00
+C290,Publicar extrato,2023-04-14 00:00:00+00:00
+C291,Registrar justificativa,2022-01-09 00:00:00+00:00
+C291,Encaminhar à instrução,2022-01-10 00:00:00+00:00
+C291,Emitir parecer técnico,2022-01-20 00:00:00+00:00
+C291,Emitir parecer jurídico,2022-02-02 00:00:00+00:00
+C291,Aprovar aditivo,2022-02-05 00:00:00+00:00
+C291,Assinar TA fora da vigência,2022-02-13 00:00:00+00:00
+C291,Publicar extrato,2022-02-23 00:00:00+00:00
+C292,Registrar justificativa,2022-10-31 00:00:00+00:00
+C292,Encaminhar à instrução,2022-10-31 00:00:00+00:00
+C292,Emitir parecer jurídico,2022-11-07 00:00:00+00:00
+C292,Emitir parecer técnico,2022-11-11 00:00:00+00:00
+C292,Aprovar aditivo,2022-11-14 00:00:00+00:00
+C292,Assinar TA fora da vigência,2022-11-19 00:00:00+00:00
+C292,Publicar extrato,2022-11-24 00:00:00+00:00
+C293,Registrar justificativa,2023-06-06 00:00:00+00:00
+C293,Encaminhar à instrução,2023-06-06 00:00:00+00:00
+C293,Emitir parecer jurídico,2023-06-17 00:00:00+00:00
+C293,Emitir parecer técnico,2023-06-21 00:00:00+00:00
+C293,Aprovar aditivo,2023-06-26 00:00:00+00:00
+C293,Assinar TA fora da vigência,2023-06-28 00:00:00+00:00
+C293,Publicar extrato,2023-07-03 00:00:00+00:00
+C294,Registrar justificativa,2023-04-02 00:00:00+00:00
+C294,Encaminhar à instrução,2023-04-02 00:00:00+00:00
+C294,Emitir parecer técnico,2023-04-10 00:00:00+00:00
+C294,Emitir parecer jurídico,2023-04-20 00:00:00+00:00
+C294,Aprovar aditivo,2023-04-21 00:00:00+00:00
+C294,Assinar TA fora da vigência,2023-04-28 00:00:00+00:00
+C294,Publicar extrato,2023-05-01 00:00:00+00:00
+C295,Registrar justificativa,2023-03-22 00:00:00+00:00
+C295,Encaminhar à instrução,2023-03-22 00:00:00+00:00
+C295,Emitir parecer jurídico,2023-04-03 00:00:00+00:00
+C295,Emitir parecer técnico,2023-04-12 00:00:00+00:00
+C295,Aprovar aditivo,2023-04-14 00:00:00+00:00
+C295,Assinar TA na vigência,2023-04-22 00:00:00+00:00
+C295,Publicar extrato,2023-05-01 00:00:00+00:00
+C296,Registrar justificativa,2023-04-26 00:00:00+00:00
+C296,Encaminhar à instrução,2023-04-27 00:00:00+00:00
+C296,Emitir parecer técnico,2023-05-02 00:00:00+00:00
+C296,Emitir parecer jurídico,2023-05-12 00:00:00+00:00
+C296,Aprovar aditivo,2023-05-16 00:00:00+00:00
+C296,Assinar TA fora da vigência,2023-05-22 00:00:00+00:00
+C296,Publicar extrato,2023-05-30 00:00:00+00:00
+C297,Registrar justificativa,2022-12-26 00:00:00+00:00
+C297,Encaminhar à instrução,2022-12-27 00:00:00+00:00
+C297,Emitir parecer técnico,2023-01-01 00:00:00+00:00
+C297,Emitir parecer jurídico,2023-01-10 00:00:00+00:00
+C297,Aprovar aditivo,2023-01-11 00:00:00+00:00
+C297,Assinar TA fora da vigência,2023-01-19 00:00:00+00:00
+C297,Publicar extrato,2023-01-25 00:00:00+00:00
+C298,Registrar justificativa,2022-03-01 00:00:00+00:00
+C298,Encaminhar à instrução,2022-03-02 00:00:00+00:00
+C298,Emitir parecer jurídico,2022-03-17 00:00:00+00:00
+C298,Emitir parecer técnico,2022-03-25 00:00:00+00:00
+C298,Aprovar aditivo,2022-03-29 00:00:00+00:00
+C298,Assinar TA fora da vigência,2022-03-31 00:00:00+00:00
+C298,Publicar extrato,2022-04-09 00:00:00+00:00
+C299,Registrar justificativa,2022-01-28 00:00:00+00:00
+C299,Encaminhar à instrução,2022-01-28 00:00:00+00:00
+C299,Emitir parecer técnico,2022-02-10 00:00:00+00:00
+C299,Emitir parecer jurídico,2022-02-17 00:00:00+00:00
+C299,Aprovar aditivo,2022-02-21 00:00:00+00:00
+C299,Assinar TA fora da vigência,2022-02-26 00:00:00+00:00
+C299,Publicar extrato,2022-03-06 00:00:00+00:00

@@ -1,0 +1,14 @@
+﻿cenario;termino;variacao_sobre_270;frentes_criticas;regra_menor_folga;otimo_espera_deliberada;nos;arcos
+Linha de base;270;0;MAI;;;;
+REQ-02: +30 em PRE, cinco municipios;300;30;MAI;;;;
+REQ-03: +20 em INS/EQP, cinco municipios;290;20;MAI;;;;
+REQ-04: +20 em FUN/EST, Mairi;290;20;MAI;;;;
++30 em PRE, so Esplanada (folga 25);275;5;ESP;;;;
+Os tres primeiros combinados;340;70;MAI;;;;
+Adiantamento: -20 em FUN/EST, Mairi;260;-10;POC;;;;
+Adiantamento: -10 em PRE, so Esplanada;270;0;MAI;;;;
+ENG = 4 (de 5);320-365;+50 a +95;;345;320;2395;2936
+ENG = 3 (de 5);325-375;+55 a +105;;360;325;54354;65573
+ELET = 8 (de 10);305-305;+35 a +35;;305;300;68;127
+PEDR = 14 (de 15);320-390;+50 a +120;;320;320;1121;1405
+PEDR = 12 (de 15);320-390;+50 a +120;;320;320;1121;1405

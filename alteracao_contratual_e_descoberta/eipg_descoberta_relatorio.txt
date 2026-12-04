@@ -1,0 +1,8 @@
+Log sintetico [I]: 200 casos, 1564 eventos, 9 atividades
+Inductive Miner: 10 lugares, 10 transicoes (1 silenciosas), 22 arcos
+Aderencia (fitness) por reproducao de marcas do modelo descoberto no proprio log: 1.000
+Pontos de decisao 'assinar no termo' x 'fora do termo': 1
+Guarda por arvore de decisao (profundidade 1): delta <= 0.50 -> no termo; > 0.50 -> fora do termo | acuracia = 1.000 (n=200)
+Como delta e inteiro, o limiar 0,50 equivale a guarda [delta <= 0] / [delta > 0] da CPN P4.
+
+Limites: (1) regra injetada na simulacao; (2) cpnpy.discovery.traditional.apply nao descobriu guardas neste teste (guardas = None) e falhou com enable_timing_discovery=True (IndentationError ao compor o codigo); (3) exportacao direta para CPN Tools nao testada.

@@ -1,0 +1,34 @@
+A. ESPACO DE ESTADOS (3 marcas: uma por ramo de guarda)
+   statistics: {'RG_nodes': 729, 'RG_arcs': 2430, 'SCC_nodes': 125, 'SCC_arcs': 300, 'computation_time': 0.0009396076202392578}
+   place_bounds: {'p0': (0, 3), 'p1': (0, 3), 'pAi': (0, 3), 'pBi': (0, 3), 'pA': (0, 3), 'pB': (0, 3), 'p3': (0, 3), 'p4': (0, 3), 'pAL': (0, 1), 'pF': (0, 1), 'p5': (0, 3)}
+   dead_markings: [(0, (('p0', ()), ('p1', ()), ('p3', ()), ('p4', ()), ('p5', ((('S1', (-3, -90)), 0), (('S2', (5, -90)), 0), (('S3', (5, 3)), 0))), ('pA', ()), ('pAL', ((('S2', (5, -90)), 0),)), ('pAi', ()), ('pB', ()), ('pBi', ()), ('pF', ((('S3', (5, 3)), 0),))))]
+   dead_transitions: []
+   live_transitions: []
+   impartial_transitions: []
+   home_markings: [(0, (('p0', ()), ('p1', ()), ('p3', ()), ('p4', ()), ('p5', ((('S1', (-3, -90)), 0), (('S2', (5, -90)), 0), (('S3', (5, 3)), 0))), ('pA', ()), ('pAL', ((('S2', (5, -90)), 0),)), ('pAi', ()), ('pB', ()), ('pBi', ()), ('pF', ((('S3', (5, 3)), 0),))))]
+   limites: {'p0': (0, 3), 'p1': (0, 3), 'pAi': (0, 3), 'pBi': (0, 3), 'pA': (0, 3), 'pB': (0, 3), 'p3': (0, 3), 'p4': (0, 3), 'pAL': (0, 1), 'pF': (0, 1), 'p5': (0, 3)}
+   marcacoes mortas: 1 | home: 1
+   transicoes mortas: []
+
+B. REPRODUCAO DE MARCAS - 16 TAs de prazo (Quadro 2). DE = assinatura - termino de execucao; DV = ... - vigencia
+   TA   | DE (d) | DV (d) | transicao | origem do termino de vigencia | EV-01
+   TA1  |     +3 |   -102 | t3b       | [H] execucao anterior + 105 d | 
+   TA3  |     +8 |    -97 | t3b       | [H] execucao anterior + 105 d | sim
+   TA4  |     +0 |   -105 | t3a       | [R] vigencia declarada no TA anterior | sim
+   TA6  |     -4 |   -109 | t3a       | [H] execucao anterior + 105 d | 
+   TA8  |    +10 |    -95 | t3b       | [H] execucao anterior + 105 d | sim
+   TA9  |     -7 |   -112 | t3a       | [H] execucao anterior + 105 d | sim
+   TA10 |     +2 |   -103 | t3b       | [H] execucao anterior + 105 d | sim
+   TA12 |     +0 |   -105 | t3a       | [R] vigencia declarada no TA anterior | 
+   TA13 |     +9 |    -96 | t3b       | [R] vigencia declarada no TA anterior | 
+   TA14 |     +0 |   -105 | t3a       | [R] vigencia declarada no TA anterior | 
+   TA15 |    +11 |    -94 | t3b       | [R] vigencia declarada no TA anterior | 
+   TA16 |    +12 |    -93 | t3b       | [R] vigencia declarada no TA anterior | 
+   TA18 |    +45 |    -60 | t3b       | [R] vigencia declarada no TA anterior | 
+   TA19 |     +0 |   -105 | t3a       | [R] vigencia declarada no TA anterior | 
+   TA20 |     -4 |   -109 | t3a       | [R] vigencia declarada no TA anterior | 
+   TA21 |    +82 |    -23 | t3b       | [R] vigencia declarada no TA anterior | 
+
+   Totais (16 TAs): t3a=7 (assinado no termo de execucao), t3b=9 (execucao vencida, vigencia aberta), t3c=0 (fora da vigencia)
+   EV-01 (5 TAs): DE>0 em 3; DE=0 em 1; DE<0 em 1; DV>0 em 0
+   Vigencia anterior documentada [R]: 10 de 16; hipotese [H] (+105 d): 6

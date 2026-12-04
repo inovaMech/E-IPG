@@ -1,0 +1,21 @@
+Rede descoberta promovida a CPN: 10 lugares, 10 transicoes, 22 arcos; colour set TA = ID x DIAS; guardas em 2 transicoes (limiar da arvore = 0.50).
+
+Reproducao dos 16 TAs de prazo na CPN promovida (marca = (TA, DE)):
+  TA1   DE=  +3  -> Assinar fora do termo
+  TA3   DE=  +8  -> Assinar fora do termo
+  TA4   DE=  +0  -> Assinar no termo
+  TA6   DE=  -4  -> Assinar no termo
+  TA8   DE= +10  -> Assinar fora do termo
+  TA9   DE=  -7  -> Assinar no termo
+  TA10  DE=  +2  -> Assinar fora do termo
+  TA12  DE=  +0  -> Assinar no termo
+  TA13  DE=  +9  -> Assinar fora do termo
+  TA14  DE=  +0  -> Assinar no termo
+  TA15  DE= +11  -> Assinar fora do termo
+  TA16  DE= +12  -> Assinar fora do termo
+  TA18  DE= +45  -> Assinar fora do termo
+  TA19  DE=  +0  -> Assinar no termo
+  TA20  DE=  -4  -> Assinar no termo
+  TA21  DE= +82  -> Assinar fora do termo
+
+Totais: no termo = 7; fora do termo (DE > 0) = 9; coincide com a classificacao da pagina de alteracao contratual: True

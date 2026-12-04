@@ -1,0 +1,35 @@
+1. CPM SEM RESTRICAO DE EQUIPE (capacidade = demanda simultanea maxima: {'ENG': 5, 'MESTRE': 5, 'PEDR': 15, 'ELET': 10})
+   termino CPN = 270 dias | termino CPM por grafo = 270 dias
+   25 pacotes: ES, EF, LS, LF e folga total identicos ao grafo: True
+   folga total por frente: ESP 25, IGU 15, MAI 0, MSJ 15, POC 10 | duracao por frente: ESP 245, IGU 255, MAI 270, MSJ 255, POC 260
+
+2. ESPACO DE ESTADOS (modulo completo, sem restricao de equipe)
+   nos = 7842 | arcos = 32525 | tempo = 17.3 s
+   limites (min, max) = {'FRENTES': (0, 5), 'EQUIPES': (35, 35), 'HIST': (0, 25), 'CONS': (0, 1), 'ATV-00': (0, 1), 'REV': (0, 5), 'FOLGAS': (0, 25)}
+   marcacoes mortas = 1 | home = 1 | morta e home: True
+   transicoes mortas = []
+
+3. CENARIOS DE VARIACAO DE DURACAO [H] (sem restricao de equipe)
+   cenario | termino CPN | variacao sobre 270 | termino grafo | confere | frente(s) critica(s)
+   Linha de base | 270 | +0 | 270 | True | MAI
+   REQ-02: +30 em PRE, cinco municipios | 300 | +30 | 300 | True | MAI
+   REQ-03: +20 em INS/EQP, cinco municipios | 290 | +20 | 290 | True | MAI
+   REQ-04: +20 em FUN/EST, Mairi | 290 | +20 | 290 | True | MAI
+   +30 em PRE, so Esplanada (folga 25) | 275 | +5 | 275 | True | ESP
+   Os tres primeiros combinados | 340 | +70 | 340 | True | MAI
+   Adiantamento: -20 em FUN/EST, Mairi | 260 | -10 | 260 | True | POC
+   Adiantamento: -10 em PRE, so Esplanada | 270 | +0 | 270 | True | MAI
+
+4. EQUIPES LIMITADAS [H] (despacho imediato: o tempo so avanca quando nenhum pacote pode iniciar)
+   cenario | nos | arcos | marcacoes mortas | termino min-max (CPN) | enumeracao independente | confere | regra menor folga | otimo c/ espera deliberada (CP-SAT)
+   ENG = 4 | 2395 | 2936 | 81 | 320-365 | 320-365 | True | 345 | 320 (OPTIMAL)
+   ENG = 3 | 54354 | 65573 | 1887 | 325-375 | 325-375 | True | 360 | 325 (OPTIMAL)
+   ELET = 8 | 68 | 127 | 1 | 305-305 | 305-305 | True | 305 | 300 (OPTIMAL)
+   PEDR = 14 | 1121 | 1405 | 44 | 320-390 | 320-390 | True | 320 | 320 (OPTIMAL)
+   PEDR = 12 | 1121 | 1405 | 44 | 320-390 | 320-390 | True | 320 | 320 (OPTIMAL)
+
+5. CAPACIDADE MINIMA SEM PRORROGACAO (uma funcao reduzida por vez; demais na demanda maxima)
+   ENG: com 5 -> 270 dias; com 4 -> 320 a 365 dias
+   PEDR: com 15 -> 270 dias; com 14 -> 320 a 390 dias
+   ELET: com 10 -> 270 dias; com 9 -> 305 a 305 dias
+   MESTRE: com 5 -> 270 dias; com 4 -> regra menor folga 500 dias; otimo com espera deliberada 325 dias (espaco de estados nao gerado: explosao combinatoria)

@@ -1,0 +1,37 @@
+Grafo: 56 elementos, 56 relacoes (tipagem validada)
+
+Q1 - Requisitos sem criterio de verificacao (VERIFICA):
+   nenhum
+
+Q2 - Analise de impacto: requisitos afetados por evento (AFETA) e entregas que os atendem (ATENDE):
+   EV-01 afeta REQ-01, REQ-02, REQ-03, REQ-04, REQ-05
+      REQ-01: entregas = ETI-GLOBAL
+      REQ-02: entregas = ETI-MUN-PRE
+      REQ-03: entregas = ETI-MUN-INS/EQP
+      REQ-04: entregas = ETI-MAI-FUN/EST
+      REQ-05: entregas = ETI-MUN-BLOCO, ETI-MUN-PROJ
+   EV-02 afeta REQ-03, REQ-05, REQ-06
+      REQ-03: entregas = ETI-MUN-INS/EQP
+      REQ-05: entregas = ETI-MUN-BLOCO, ETI-MUN-PROJ
+      REQ-06: entregas = ETI-GERENC
+
+Q3 - Requisitos afetados que NAO possuem entrega associada (lacuna de rastreabilidade):
+   nenhum
+
+Q4 - Distribuicao das relacoes por status:
+   [C] 12 (21.4%)
+   [R] 0 (0.0%)
+   [H] 44 (78.6%)
+
+Q5 - Verificabilidade com a evidencia disponivel (Quadro 4):
+   VER-01: parcial - datas de assinatura e termino disponiveis; cronograma fisico-financeiro ausente
+   VER-02: nao     - termos de liberacao dos terrenos ausentes
+   VER-03: nao     - versoes de projeto aprovadas/congeladas ausentes
+   VER-04: nao     - registros pluviometricos ausentes
+   VER-05: parcial - metas fisicas nos TAs; Boletim de Aditivo do TA 7 e projeto vigente ausentes
+   VER-06: parcial - valores e percentuais nos TAs; memorias de calculo ausentes; base legal pendente
+   Resumo: sim=0, parcial=3, nao=3 de 6
+
+Q6 - Cobertura de evidencia [C]: TAs (EVD) por evento
+   EV-01: 5 evidencias documentais
+   EV-02: 4 evidencias documentais
