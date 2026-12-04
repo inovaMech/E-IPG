@@ -1,5 +1,5 @@
 Pagina de rastreabilidade (CPN-Py): 11 elementos; amostra de 8 relacoes (uma por tipo) + 3 de teste
-Disparos: 11; tempo 7.8 s
+Disparos: 11; tempo 2.6 s
 Registradas: 8; rejeitadas: 3 -> ['T1', 'T2', 'T3']; ainda candidatas: 0
 Instancia completa: 56 relacoes; todas satisfazem a regra de tipagem (verificada fora da CPN): True
 EV-01: requisitos afetados ['REQ-01']; evidencias ['EVD-TA03']; decisoes ['DEC-01']

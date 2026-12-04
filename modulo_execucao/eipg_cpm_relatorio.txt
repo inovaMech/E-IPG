@@ -4,7 +4,7 @@
    folga total por frente: ESP 25, IGU 15, MAI 0, MSJ 15, POC 10 | duracao por frente: ESP 245, IGU 255, MAI 270, MSJ 255, POC 260
 
 2. ESPACO DE ESTADOS (modulo completo, sem restricao de equipe)
-   nos = 7842 | arcos = 32525 | tempo = 17.3 s
+   nos = 7842 | arcos = 32525 | tempo = 14.4 s
    limites (min, max) = {'FRENTES': (0, 5), 'EQUIPES': (35, 35), 'HIST': (0, 25), 'CONS': (0, 1), 'ATV-00': (0, 1), 'REV': (0, 5), 'FOLGAS': (0, 25)}
    marcacoes mortas = 1 | home = 1 | morta e home: True
    transicoes mortas = []
@@ -19,6 +19,9 @@
    Os tres primeiros combinados | 340 | +70 | 340 | True | MAI
    Adiantamento: -20 em FUN/EST, Mairi | 260 | -10 | 260 | True | POC
    Adiantamento: -10 em PRE, so Esplanada | 270 | +0 | 270 | True | MAI
+   C10: combinado com PRE -15 e INS/EQP -20, cinco municipios | 305 | +35 | 305 | True | MAI
+   C11: C10 e FUN/EST -20, Mairi | 285 | +15 | 285 | True | MAI
+   C12: combinado com as tres medidas so em Mairi | 310 | +40 | 310 | True | POC
 
 4. EQUIPES LIMITADAS [H] (despacho imediato: o tempo so avanca quando nenhum pacote pode iniciar)
    cenario | nos | arcos | marcacoes mortas | termino min-max (CPN) | enumeracao independente | confere | regra menor folga | otimo c/ espera deliberada (CP-SAT)

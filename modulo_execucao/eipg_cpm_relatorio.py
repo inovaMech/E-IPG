@@ -63,6 +63,18 @@ CEN = [("Linha de base", {}),
                                          ("MAI", "FUN"): 20}),
        ("Adiantamento: -20 em FUN/EST, Mairi", {("MAI", "FUN"): -20}),
        ("Adiantamento: -10 em PRE, so Esplanada", {("ESP", "PRE"): -10})]
+# mitigacoes [H] sobre o cenario combinado (340 dias): PRE -15 (REQ-02), INS/EQP -20 (REQ-03), FUN/EST -20 em Mairi (REQ-04)
+COMB = dict(CEN[5][1])
+def mitiga(d):
+    v = dict(COMB)
+    for k, x in d.items(): v[k] = v.get(k, 0) + x
+    return v
+CEN += [("C10: combinado com PRE -15 e INS/EQP -20, cinco municipios",
+         mitiga({**{(o, "PRE"): -15 for o in OBRAS}, **{(o, "INS"): -20 for o in OBRAS}})),
+        ("C11: C10 e FUN/EST -20, Mairi",
+         mitiga({**{(o, "PRE"): -15 for o in OBRAS}, **{(o, "INS"): -20 for o in OBRAS}, ("MAI", "FUN"): -20})),
+        ("C12: combinado com as tres medidas so em Mairi",
+         mitiga({("MAI", "PRE"): -15, ("MAI", "INS"): -20, ("MAI", "FUN"): -20}))]
 p("\n3. CENARIOS DE VARIACAO DE DURACAO [H] (sem restricao de equipe)")
 p("   cenario | termino CPN | variacao sobre 270 | termino grafo | confere | frente(s) critica(s)")
 linhas = []
